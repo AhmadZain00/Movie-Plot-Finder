@@ -1,0 +1,10 @@
+{
+  "name": "movie-plot-finder-web-app",
+  "version": "1.0.0",
+  "description": "Browser interface for the DSC3101 Movie Plot Finder project",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

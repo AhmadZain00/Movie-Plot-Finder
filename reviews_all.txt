@@ -1,0 +1,1252 @@
+## Q1 – a detective investigates a murder (pool 15)
+### DOC 1 | doc_id 852 | Trent's Last Case
+```text
+A leading financier is found dead at his home, leading amateur detective Philip Trent to investigate the case.
+```
+Decision: ______
+Notes: ______
+
+### DOC 2 | doc_id 877 | The Benson Murder Case
+```text
+A ruthless, crooked stockbroker is murdered at his luxurious country estate, and detective Philo Vance just happens to be there; he decides to find out who killed him.[3]
+```
+Decision: ______
+Notes: ______
+
+### DOC 3 | doc_id 1379 | Sinister Hands
+```text
+A millionaire is murdered at a séance at a fortune-teller’s home. Detective Capt Herbert Devlin, played by Jack Mulhall, and Detective Watkins investigate the crime only to discover all attendees have a motive.[1]
+```
+Decision: ______
+Notes: ______
+
+### DOC 4 | doc_id 1424 | The Woman in Room 13
+```text
+Laura Bruce is divorced from her husband following an unpleasant matrimonial term. She then marries Paul Ramsey, whom she has always loved. Dick Turner, his employer and enamored of Laura, sends her husband away on a business trip. A murder is committed and detective John Bruce seeks to fasten the crime upon Paul. After he fails to do so, a happy ending results.
+```
+Decision: ______
+Notes: ______
+
+### DOC 5 | doc_id 1539 | Murder on the Campus
+```text
+Reporter Bill Bartlett is researching a piece on students, but soon finds himself investigating a murder. He hears a gunshot coming from a college bell tower, and finds himself a murder suspect when police captain Ed Kyne discovers him at the scene of the crime. Bartlett also finds himself in love with one of the chief suspects, Lillian Voyne, and is designated to cover the story as a reporter. After two more students are killed, Bartlett enlists the help of C. Edson Hawley, respected college professor and amateur detective.
+```
+Decision: ______
+Notes: ______
+
+### DOC 6 | doc_id 1632 | Charlie Chan in London
+```text
+When a young English man is convicted of murder and sentenced to hang, his sister and her fiancé, convinced of his innocence, ask visiting detective Charlie Chan to investigate the crime and find the real murderer. In order to solve the mystery, he must visit a lavish country manor house in England where the suspects vary from the housekeeper to a lawyer. Events soon indicate that the murderer is still actively trying to avoid capture, but Charlie Chan must set a trap to reveal the criminal's identity.
+```
+Decision: ______
+Notes: ______
+
+### DOC 7 | doc_id 1722 | Murder at the Vanities
+```text
+Jack Ellery (Oakie) is staging a lavish musical revue, starring Eric Lander (Brisson), Ann Ware (Carlisle), and Rita Ross (Michael), supported by a cast of a hundred background singers/dancers (almost all women, and many scantily clad) and two full orchestras. On opening night, just before the show, somebody tries to kill Ware several times. Ellery calls in police lieutenant Murdock (McLaglen) of the homicide squad to investigate. During the show a private detective and then Rita are murdered. Ellery hides this from the rest of the performers, claiming the victims are just sick, and talks Murdock into investigating while the revue continues on, otherwise Ellery will go broke.
+Several twists and turns follow, but finally the murders are solved just after the show ends. In the last scene, Nancy (Wing), a squeaky pretty blonde showgirl, finally gets to tell Ellery and Murdock what she has attempted to tell Ellery several times throughout the show. However, he kept putting her off, she was just trying to gain his attention, and he was too busy staging the show. She actually had a vital piece of information that would have solved the first murder much sooner, and might have prevented the second murder. Now that the show is over and a success, Ellery's attention is finally on her, and they go out for the night to celebrate. She giggles once again and moves off stage left in front of him, and then Oakie breaks the fourth wall just momentarily, looking into the camera with a devilish grin, before he follows her.
+```
+Decision: ______
+Notes: ______
+
+### DOC 8 | doc_id 1766 | The Thin Man
+```text
+Nick Charles (William Powell), a retired detective, and his wife Nora (Myrna Loy) are attempting to settle down. They are based in San Francisco but decide to spend the Christmas holidays in New York. There Nick is pressed back into service by Dorothy Wynant (Maureen O'Sullivan), a young woman whose father was an old client of Nick's. The man, Clyde Wynant (the title's "thin man"), was supposed to be on a secret business trip and promised to be home before his daughter's wedding, but has mysteriously vanished. She convinces Nick to take the case, much to the amusement of his socialite wife. It starts out as a missing person case, but when Wynant's former secretary and love interest, Julia Wolf, is found dead, evidence points to Wynant as the prime suspect. Dorothy refuses to believe that her father is guilty. The detective uncovers clues and eventually solves the mystery of the disappearance.
+The murderer is revealed in a classic dinner party scene that features all of the suspects. A skeletonized body, found during the investigation, had been assumed to be that of a "fat man" because it was wearing oversized clothing. The clothes are revealed to be planted, and the identity of the body is accurately determined by an old war wound in one leg. It turns out that the body belongs to a "thin man": the missing Wynant. The real killer is uncovered at the dinner party, before he almost takes the life of someone who knows too much.
+```
+Decision: ______
+Notes: ______
+
+### DOC 9 | doc_id 1919 | The Nitwits
+```text
+Cigar-stand attendants Johnny (Wheeler) and Newton (Woolsey) get mixed up in a murder investigation at a radio station.
+```
+Decision: ______
+Notes: ______
+
+### DOC 10 | doc_id 1955 | A Shot in the Dark
+```text
+A college student (Charles Starrett) discovers his roommate’s body hanging from a window and calls the police. What at first looks like suicide turns out to be murder. While a police investigation is ongoing, more students are killed.
+```
+Decision: ______
+Notes: ______
+
+### DOC 11 | doc_id 2044 | Hopalong Cassidy Returns
+```text
+Town marshal Hopalong Cassidy investigates the murder of a gold miner who was killed before he could file his claim.
+```
+Decision: ______
+Notes: ______
+
+### DOC 12 | doc_id 2209 | Love Under Fire
+```text
+During the Spanish Civil War, a detective from Scotland Yard falls in love with a woman he had believed to be a jewel thief.
+```
+Decision: ______
+Notes: ______
+
+### DOC 13 | doc_id 2277 | We Who Are About to Die
+```text
+A man is kidnapped by mobsters after quitting his job, then wrongly arrested, tried, and sentenced to death for murders they committed. A suspicious detective thinks he's innocent and works to save his life.
+```
+Decision: ______
+Notes: ______
+
+### DOC 14 | doc_id 2318 | Charlie Chan in Honolulu
+```text
+The film opens with Detective Chan rushing to the hospital to be with his daughter as she prepares to give birth to his first grandchild. While Charlie Chan waits at the hospital, his "number two" son Jimmy intercepts a message intended for Charlie about a murder on board the freighter Susan B. Jennings.
+The freighter is on its way from Shanghai to Honolulu under the leadership of Captain Johnson (Robert Barrat). Jimmy wants to prove his investigative skills to his father and so boards the Jennings pretending to be Charlie Chan, with his younger brother Tommy (Layne Tom Jr.) in tow. The ruse doesn't last long and soon the real Chan arrives on board, interrogating a motley assortment of crooks, heiresses and crew as he works to solve a crime whose only witness is secretary Judy Haynes (Phyllis Brooks).
+```
+Decision: ______
+Notes: ______
+
+### DOC 15 | doc_id 2422 | There's Always a Woman
+```text
+Bill Reardon's (Melvyn Douglas) private detective agency is not making any money, so he decides to swallow his pride and return to work for the district attorney as a special investigator. His wife Sally (Joan Blondell), who persuaded him to start his own business, decides to keep the agency going herself.
+Sally is quickly hired by Lola Fraser (Mary Astor) to investigate Anne Calhoun (Frances Drake), a former girlfriend of Lola's husband Walter (Lester Matthews) who has been in contact with him. At a nightclub owned by Nick Shane (Jerome Cowan), pretending to be out with Bill for pleasure rather than business, Sally witnesses Anne's angry fiancé Jerry Marlowe (Robert Paige) threatening Walter, and before long Walter ends up dead.
+Jerry is the prime suspect. Mr. Ketterling (Pierre Watkin), Jerry's employer, talks him into hiring Sally to prove him innocent. Shane could be behind it, she figures, but his body is found in the Reardons' apartment, where Sally catches a whiff of a familiar perfume, Lola's. Escaping police custody as a murder suspect, Sally gets Lola to sign a confession that she killed Shane in self defense by pretending to have found her handkerchief at the scene of the crime. However, Bill arrests Lola for hiring Shane to kill Walter to inherit all of his estate instead of getting a divorce settlement. When Shane started blackmailing her, she killed him.
+```
+Decision: ______
+Notes: ______
+
+## Q2 – a bank robbery is planned or attempted (pool 12)
+### DOC 1 | doc_id 153 | The Bad Boy
+```text
+Small town youth Jimmie Bates (Robert Harron) is a well-intentioned, but troubled youth. Jimmie is a rowdy boy who is always getting into trouble and playing pranks on his friends and neighbors. Although deeply in love with young Mary (Mildred Harris), he eventually spurns Mary's affection for the more outgoing and worldly young Ruth (Colleen Moore).
+Eventually, Jimmie's father Mr. Bates (Richard Henry Cummings), in a fit of exasperation with the boy's antics, beats him severely and Jimmie runs away from home. While on the lam Jimmie becomes involved with a criminal gang of thieves and Jimmie serves a sentence in jail. After completing his sentence, Jimmie vows to turn over a new leaf. However, the gang of thieves decide they are going to rob Jimmie's hometown bank. Jimmie tries desperately to foil the attempt during the robbery and is wounded and arrested by the sheriff (William H. Brown) as the robbery suspect. Jimmie escapes from jail and seeks out his true love Mary who hides Jimmie at her home and nurses him back to health.
+After regaining his strength, Jimmie sets about vindicating himself to his parents and townspeople. Jimmie eventually pursues and captures real perpetrator in his father's yard. After his capture, the criminal finally admits that Jimmie was not a participant in the robbery attempt and Jimmie is finally redeemed in the eyes of his family.
+```
+Decision: ______
+Notes: ______
+
+### DOC 2 | doc_id 287 | A Romance of Happy Valley
+```text
+As described in a film magazine,[3] the senior John L. Logan (Fawcett) and his wife (Bruce) are very religious, and are taken aback when John Jr. (Harron) announces that he plans to leave their Southern farm and go to New York City to get rich. They take him to church and pray until he accepts religion. His sweetheart Jennie Timberlake (Gish) is afraid that he will backslide, which he does when the lure of the city becomes too strong for him. He is gone seven years and returns a rich man, but is not recognized when he returns home, which is now taking in boarders. Meanwhile, his father has fallen on hard times and is trying to get money to pay the farm's mortgage, and plans to murder the stranger staying at his home, not realizing it is his son. In town, there is a bank robbery and the robber is chased to the Logan farm. The mother sees that her son has returned home, and the father's remorse ends only as the family is once more together. It is then revealed that it was the bank robber that had been shot by the father. The faithful Jennie and John Jr. end up together at the end.
+```
+Decision: ______
+Notes: ______
+
+### DOC 3 | doc_id 376 | The Haunted House
+```text
+Keaton plays a teller at a successful bank. Unbeknownst to him, the manager at the bank and his gang are planning on pulling off a robbery and hiding in an old house which they have rigged up with booby traps and effects to make it appear to be haunted. After a mishap that afternoon with Keaton getting glue all over the money and himself, he almost thwarts the gang's robbery but when the owner of the bank walks in and sees Keaton armed with a gun he assumes it was he who tried to rob it. Keaton flees and takes refuge in the old house; however, a troupe of actors from a theatre production are also in the house and are clad in their scary costumes (ghosts, skeletons etc) leading Keaton and the gang of robbers to believe the house actually is haunted. After Keaton has many encounters with the "ghosts" and the house's booby traps, he discovers the scam and the manager is revealed as being behind the robbery. As the manager is about to be taken away, he hits Keaton over the head and knocks him out before escaping. Next we see Keaton being awoken by two angels at the foot of a large stairway which he ascends all the way to Heaven. He asks Saint Peter to be let in but is denied and is sent all the way down to Hell. However, this is all revealed to be a dream sequence as Keaton regains consciousness in the house seconds later.
+```
+Decision: ______
+Notes: ______
+
+### DOC 4 | doc_id 851 | Thunderbolt
+```text
+Thunderbolt Jim Lang (George Bancroft (actor)), wanted on robbery and murder charges, ventures out with his girl, "Ritzy" (Fay Wray), to a Harlem nightclub, where she informs him that she is going straight. During a raid on the club, Thunderbolt escapes. His gang shadows Ritzy and reports that she is living with Mrs. Moran (Eugenie Besserer), whose son, Bob (Richard Arlen), a bank clerk, is in love with Ritzy. Fearing for Bob's safety, Ritzy engineers a police trap for Thunderbolt; he escapes but is later captured, tried, and sentenced to be executed at Sing Sing. From the death house, he successfully plots to frame Bob in a bank robbery and killing. Bob is placed in the facing cell, and guards frustrate Thunderbolt's attempts to get to his rival. When Ritzy marries Bob in the death house, Thunderbolt confesses his part in Bob's conviction. He plots to kill the boy on the night of his execution, but instead at the last minute his hand falls on Bob's shoulder in a gesture of friendship.
+```
+Decision: ______
+Notes: ______
+
+### DOC 5 | doc_id 977 | Outside the Law
+```text
+Robinson plays the ruthless boss of a criminal gang, willing to do anything to prevent a rival gangster from pulling off a bank robbery on 'his' patch.
+```
+Decision: ______
+Notes: ______
+
+### DOC 6 | doc_id 1019 | Sweet Mama
+```text
+When the film begins we find Alice White stranded several hundred miles away from New York with a burlesque troupe. She receives a telegraph that her boyfriend, played by David Manners, is in jail. White boards a train headed for New York without a ticket because she has no money. When the conductor discovers she has no ticket she is almost thrown off the train. A detective, played by Robert Elliott, befriends White and offers to let White borrow the money she needs for a ticket. When she arrives in New York she finds that Manners has been bailed out by a friend and is working for Kenneth Thomson, playing as a gangster who runs a nightclub. White is disappointed to find that her boyfriend is working for criminals. She gets some money from Manners to pay back Elliott for the money he gave her for a train ticket. Elliott notices that she is paying with bills that have been reported stolen. White confesses everything she knows to the detective about her boyfriend and his new employer. Elliott asks White to get a job at the nightclub so that she can get evidence against the gangsters and in return he promises to clear her boyfriend of any wrongdoing. White easily gets a job singing and dancing at the club. Eventually she hears plans about a bank robbery and reports everything to Elliott. When the gangster attempt to rob the bank they realize that the police are watching and waiting and conclude that someone has informed the police ahead of time. Thompson suspects that White has informed the police. In order to save her, Manners implicates himself and the gangsters get ready to stage an accidental suicide for him. They plan to throw Manners out of the window of Thompson's penthouse apartment. White informs the police and arrives in the nick of time to save Manners. Thompson, realizing now that the police have ample evidence against him, attempts to escape and is shot by the police. Manners and White are happily reunited and the film ends.
+```
+Decision: ______
+Notes: ______
+
+### DOC 7 | doc_id 1064 | Branded
+```text
+Dale (Buck Jones) and sidekick 'Swede' (John Oscar) break up a stage robbery only to be arrested for the robbery. Escaping to a new town they make an enemy of Moore (Albert J. Smith).[2]
+```
+Decision: ______
+Notes: ______
+
+### DOC 8 | doc_id 1238 | American Madness
+```text
+In the Great Depression era, the Board of Directors of Thomas Dickson's bank want Dickson (Walter Huston) to merge with New York Trust and resign. He refuses. One night, Dickson's bank is robbed of $100,000. The suspect is Matt Brown (Pat O'Brien), an ex-convict whom Dickson hired and appointed Chief Teller. Brown, who's very loyal to Dickson, refuses to say where he was that night. He has two witnesses for his alibi, Mrs. Dickson (Kay Johnson) and fellow worker Cyril Cluett (Gavin Gordon), but Brown is protecting Dickson from finding out that Mrs. Dickson was with Cluett having a romantic evening. Cluett, who has a $50,000 gambling debt, is responsible for the robbery, but lets Brown take the rap.
+Word of the robbery causes a run on the bank, but friends of the banker come to his aid, and the bank is saved.
+```
+Decision: ______
+Notes: ______
+
+### DOC 9 | doc_id 1462 | The Crime of the Century
+```text
+A bank official, whom a doctor had earlier hypnotized to obtain money from the bank's vault, is found murdered.
+```
+Decision: ______
+Notes: ______
+
+### DOC 10 | doc_id 1536 | The Midnight Patrol
+```text
+Laurel and Hardy play two policemen on night patrol, hence the title. They are given instructions to investigate a reported break-in but in the process of gathering the details from HQ they stumble upon a would be thief who is attempting to crack the safe of a small store. Laurel mistakes him for the store owner, even going so far as to give assistance in the safe cracking, when Hardy enters to see what is keeping Laurel the boys manage to work out that the thief is not the store owner and rather than arrest him order him to appear in court at a date to suit the criminal. The boys head back to their car only to find the same thief attempting to steal it, angered Hardy insists that he must 'appear Tuesday' after all (a day the criminal is planning a bank robbery).
+On arriving at the alleged crime scene the audience sees that the case is that the owner of the mansion got locked out and so there is no actual robber or robbery at the location. The boys however are unaware of this and attempt to break down the front door and eventually manage to succeed with great effort, having causing a great deal of damage to the property they proceed to arrest the owner of the property who they perceive to be the robber.
+The boys bring the suspect in to great praise by their colleagues, however the real identity of the 'robber' soon becomes apparent as the other officers recognize him as the Chief of Police. Realizing their error Hardy explains that they are 'new', the Chief seemingly does not accept this excuse and as the boys flee off-screen he opens fire. The other officers then remove their hats indicating that deaths have occurred and the Chief says "send for the coroner".
+```
+Decision: ______
+Notes: ______
+
+### DOC 11 | doc_id 1769 | Thunder Over Texas
+```text
+The film opens with an apparent bank robbery terminated when the driver of the alleged getaway car is fatally shot by a sniper. Inside the car is the late driver's daughter, Tiny Norton who is adopted by rancher Ted Wright and his Three Stooges type ranch hands, Tom, Dick and Harry, the "Three Radio Nuts" who spend their time impersonating radio stars. The robbery and assassination of Tiny's father was orchestrated by a cruel and corrupt banker in cahoots with a crooked sheriff.
+```
+Decision: ______
+Notes: ______
+
+### DOC 12 | doc_id 2342 | Go Chase Yourself
+```text
+A milquetoast bank clerk finds himself stuck a speeding trailer towed by gangsters after a bank robbery goes awry. Unfortunately for him, the police and even his own domineering wife, believe that he is the robber and so head off in hot pursuit precipitated by a fast-paced merry chase.
+```
+Decision: ______
+Notes: ______
+
+## Q3 – a prisoner escapes from prison (pool 16)
+### DOC 1 | doc_id 309 | Convict 13
+```text
+Buster, a particularly untalented golfer plays golf one morning with a group of friends. After a disastrous start he drives his ball into a nearby river but retrieves it after it is consumed by a fish. Meanwhile a convict escapes from a nearby prison and makes his way towards the golf course as the prison guards give chase. Buster's ball is once again stolen, this time by a dog who takes it a long way from the court. Buster accidentally knocks himself after his ball ricochets off of an equipment shed and while he is unconscious, the prisoner switches clothes with him. The guards give chase and Buster attempts to escape by jumping into a passing car but it turns out to belong to the warden. Though he hastily jumps into another car, he ends up going into the jail himself.
+Reading the prisoner number on Buster's clothes he deduces that he is convict 13 who is scheduled to be hanged that very morning. Luckily Buster's girlfriend replaces the hangman's noose with a long elastic rope from the gym so that Buster bounces several times after the trapdoor is opened and he survives. The other prisoners are livid that they will not get to see an execution but the warden promises to hang two prisoners in the morning to make up for today's botched execution. Later that day Buster accidentally knocks out a prison guard whilst smashing rocks and steals his uniform in order to escape. At the same time a rowdy prisoner revolts in the prison yard and knocks out each of the guards one by one. Buster accidentally stumbles into the prisoner's path whilst escaping and the prisoner believes him to be another guard. Buster temporarily restrains the prisoner by closing the gate leading into the other yard but the prisoner quickly bends the bars of the gate and pursues Buster to the gallows where Buster restrains him by tying him up using the same elasticated noose used on him earlier.
+Buster is "promoted" to Assistant Warden for his bravery but the now furious prisoner instigates a riot throughout the prison. The prisoner knocks out Buster, kidnaps his girlfriend and takes her out to the yard where the prisoners have completely overpowered the guards. Buster recovers and using a punching bag which he attaches to the elasticated rope, knocks out all of the rioting prisoners by swinging it around his head as they run around the yard. Buster celebrates but he accidentally knocks himself out when he leans on a sledgehammer which propels up and hits him in the head. However the scene then cuts back to Buster lying outside the equipment shed where he first knocked himself out being woken up by his girlfriend, the events of the short are all revealed to have been nothing more than a dream.
+```
+Decision: ______
+Notes: ______
+
+### DOC 2 | doc_id 689 | The Godless Girl
+```text
+This drama features a romance between two different teenagers: a young atheist girl, Judith Craig, and the male head of a Christian youth organization, Bob Hathaway. The two leaders and their groups attack each other, starting a riot that kills a young girl. Followed by a goofy boy, Bozo, the three are thrown into a juvenile prison with a cruel head guard and bad living conditions. The film maker makes a point of talking about the truth of prison cruelty in the middle of the movie.
+Bob, who is in love with Judy, eventually rescues her and takes shelter in an old farm where Judy, breathtaken by the romance and beauty of the forest, realizes there must be a God. They are found and taken back to prison and held in solitary confinement until a fire breaks out. Mame is Judy's new friend who is trying to get her out before she burns. But the rest of the prison girls escape. Bob, who is trusting in God to help them, finally rescues Judy with the help of Mame and Bozo; they also rescue the cruel head guard who pleads for his life and, as he is dying, sets them free for their kind act and rescue. At the very end, Bozo and Mame seem to end up together while Bob and Judy and their rekindled faith ride off together as the movie ends.
+```
+Decision: ______
+Notes: ______
+
+### DOC 3 | doc_id 968 | Numbered Men
+```text
+Bertie "Duke" Gray (Conrad Nagel) is a counterfeiter who has been sentenced to prison for ten years. Seeing that there is no chance to escape, he accepts his fate and settles down into prison life to make the best of it. Gray is friends with Bud Leonard (played by Raymond Hackett), a young man who can not stand prison for he is in love with Mary Dane (played by Bernice Claire) and misses her terribly. To make matters worse, while Hackett is in prison, the man who framed him, played by Lou Rinaldo (played by Maurice Black), is making a play for Mary. When she tempts Bud to escape he is ready to run the risk although it may mean his death. The two plan to meet each other when Hackett discloses to her that he is being sent to work on the road gang. Mary manages to get work at a farmhouse where the convicts usually eat, hoping to thereby see Bud. Rinaldo traces her to the house and schemes to get Hackett out of the way so he can have her instead. Rinaldo convinces Hackett and yet another prisoner ("King Callahan", played by Ralph Ince) whom Rinaldo had framed that now is the time to escape in the hope that he can have them caught in the attempt. Mary prevents Hackett's escape but Callahan falls for the trick. Callahan later shoots Rinaldo and is himself killed. To save Bud, who is supposed to be released soon, Gray informs against Rinaldo, although the evidence he provides will lead to an extra prison term for him. Gray is happy to make the sacrifice, knowing that Mary will be with the man she truly loves.
+```
+Decision: ______
+Notes: ______
+
+### DOC 4 | doc_id 1177 | Salvation Nell
+```text
+Young Nell (Chandler) loses her job and home and her father is sent to prison. She joins the Salvation Army and tries to redeem him when he comes out of prison, bent on continuing his life of crime.
+```
+Decision: ______
+Notes: ______
+
+### DOC 5 | doc_id 1197 | Stolen Heaven
+```text
+Mary, a girl of the streets, and Joe, a young thief, rob twenty thousand dollars and decide to spend all the money and then commit suicide. But Joe's conscience speaks louder and he confesses the crime. He goes to prison knowing that Mary will wait for him.
+```
+Decision: ______
+Notes: ______
+
+### DOC 6 | doc_id 1312 | The Last Mile
+```text
+The movie presents the life in a prison where men are on death row. Some of them are wrongfully accused and convicted, there is nothing else in their future but the electric chair.
+Richard Walters is condemned to death for crime he claims he never committed. While the drama inside the prison unfolds, his friends on the outside are trying to find evidence that he is innocent.[2]
+```
+Decision: ______
+Notes: ______
+
+### DOC 7 | doc_id 1389 | The Strange Case of Clara Deane
+```text
+A young dress designer marries an insurance agent. They soon have a daughter, But what the wife doesn't know is that her husband is actually a criminal, who soon involves her—unwittingly—in robbery. Sentenced to prison, she gives up her baby for adoption. When she is released 15 years later, she set out to find her long-lost daughter. A police inspector get involved in her search and, for reasons of his own, tries to dissuade her from finding her child.
+```
+Decision: ______
+Notes: ______
+
+### DOC 8 | doc_id 1420 | While Paris Sleeps
+```text
+Jacques Costaud, a French war veteran is sentenced to life in prison for killing a man but soon escapes from a penal colony in French Guyana. He then flees to Paris to find his daughter Manon, who believes him dead. Now he must try to keep her from being abducted into a life of prostitution and keeping his true identity a secret.
+```
+Decision: ______
+Notes: ______
+
+### DOC 9 | doc_id 1563 | Sagebrush Trail
+```text
+Sentenced for a murder he did not commit, John Brant escapes from prison determined to find the real killer. By chance Brant's narrow escape from lawmen is witnessed by Joseph Conlon who goes by the name of "Jones". Giving Brant the name of "Smith' Conlon/Jones gets him into his outlaw gang hiding out in an abandoned mine. Brant attempts to disrupt the outlaw gang's robberies and comes closer to finding his man.
+```
+Decision: ______
+Notes: ______
+
+### DOC 10 | doc_id 1783 | Whirlpool
+```text
+Buck Rankin (Jack Holt) as a shady carnival promoter. He was jailed for a major crime just after learning that his wife is pregnant. Released after twenty five years behind bars, Rankin is anxious to make contact with his daughter Sandra (Jean Arthur), who knew nothing of his existence, since Rankin convinced the warden of the prison to send his wife a letter telling her that he was killed trying to escape.[1]
+```
+Decision: ______
+Notes: ______
+
+### DOC 11 | doc_id 2082 | The Prisoner of Shark Island
+```text
+A few short hours after the assassination of President Abraham Lincoln (Frank McGlynn Sr.), Dr. Samuel Mudd (Warner Baxter) gives treatment to a man with a broken leg who shows up at his door. Mudd does not know that the president has been assassinated and the man who he is treating is John Wilkes Booth (Francis McDonald). Mudd is arrested for being an accessory in the assassination and is sent to prison on the Dry Tortugas, described as in the West Indies and referred to in the film as "America's own Devil's Island".
+After a period of ill treatment due to his notoriety, and an unsuccessful escape attempt, his skills as a doctor are requested by the Commandant of the prison. The island has been in the grip of a yellow fever epidemic and the official prison doctor has fallen ill. Dr. Mudd takes charge with the blessing of the Commandant and the cooperation of the soldier guards, and the yellow fever epidemic subsides.
+In the end he receives a pardon and is allowed to return home.
+```
+Decision: ______
+Notes: ______
+
+### DOC 12 | doc_id 2137 | Bad Guy
+```text
+A power linesman by trade, Lucky Walden owes gambling debts, plus interest, to crooked gamblers. When they come to make him pay, Lucky hits one with a wrench, killing him. He goes to jail and is sentenced to death.
+Lucky's one chance is for his brother Steve to find an eyewitness who can testify that Lucky killed the man in self-defense. When the man is found and corroborates that story, Lucky gets a stay of execution. He then earns a full parole by risking his own life in saving a fellow inmate from some dangerous high-voltage wires.
+Lucky goes back to his old tricks. He violates his parole, then coaxes Steve into helping him rig the prison's electrical bars to help him escape. Steve's girlfriend Kitty is also attracted to Lucky and wants him out of prison. The cops chase Lucky, who, in a twist of fate, is electrocuted by the wires he knows so well. Steve is sentenced to jail himself, and now regrets helping his no-good brother.
+```
+Decision: ______
+Notes: ______
+
+### DOC 13 | doc_id 2241 | San Quentin
+```text
+Pat O'Brien plays ex-Army officer Steve Jameson, who becomes the chief guard at San Quentin State Prison. Jameson gets acquainted with Mae Kennedy (Ann Sheridan) who works as a singer in a San-Francisco night club. On that same evening Red Kennedy, her brother (Humphrey Bogart), having been on the run from the police, is arrested at the nightclub where he came to see his sister.
+Red Kennedy arrives in San Quentin a few days later with another new inmate, "Sailor Boy" Hansen (Joe Sawyer). After a fight with Sailor in the courtyard on his first day, he meets Jameson, the new "Captain of the Yard," who punishes him. Mae begins a romantic relationship with Jameson, and soon finds out what he couldn't tell her before: he is the leading officer of the prison, in charge of the prisoners.
+Having been selected with Red to work outside the prison in a "road gang" constructing a new road, Sailor makes a plan to break out. At first Red refuses to join him, but later he changes his mind when it is revealed that Jameson is dating Red's sister.
+Sailor's girlfriend arrives in a car to the site where the inmates are working and simulates a flat tire. Having been assigned by a guard to change the tire, Sailor takes the tools and two hidden guns from the tool box. After menacing the guard with the guns, they take him as a hostage and flee. A wild car pursuit with the police follows. Finally, Sailor's car crashes and he dies. Red survives the crash and escapes. He makes it to Mae's flat. Jameson is already there. After a short argument, Red shoots at Jameson who is slightly injured. Red flees and is shot by a police patrol, but he has enough strength to get back to the prison, where he dies in front of the gates.
+```
+Decision: ______
+Notes: ______
+
+### DOC 14 | doc_id 2397 | Prison Break
+```text
+Joaquin Shannon (Barton MacLane) a fisherman takes the blame for a crime to protect his brother-in-law Joe Fenderson (Edward Pawley) who died from injuries from a mugging. He is sentenced to 10 years in prison for the crime. Joaquin asks Joe's sister and his girlfriend Jean Fenderson (Glenda Farrell) to wait for him, expecting to be paroled in one year for good behavior. However, in prison, he battles with Red Kincaid (Ward Bond). Joaquin's repeat altercation with Red causes him to fail his parole examination and his prison sentences are lengthened. Later, when Joaquin helps to stop a prison break which was led by Red, he is immediately released from prison.
+Joaquin reunites with Jean. However, because of his criminal record and prison sentence, he is shunned and dismissed by employers. In a bar, he meets Soapy (Paul Hurst) a fellow ex-convict. Soapy convinces Joaquin to smuggle someone out of the country, who is actually Red and has escaped from prison. When Red and Soapy show up at the boat, they force Joaquin to navigate the boat. A dying Soapy who was shot by the police, tells Joaquin that Red killed Jean's brother. After finding out the truth, Joaquin fights Red to the death.
+```
+Decision: ______
+Notes: ______
+
+### DOC 15 | doc_id 2441 | 6,000 Enemies
+```text
+District attorney Steve Donegan (Walter Pidgeon) an all-too-efficient district attorney who has sent dozens of criminals to prison finds himself framed on a bribery charge and winds up in prison himself.[2]
+```
+Decision: ______
+Notes: ______
+
+### DOC 16 | doc_id 2462 | The Big Guy
+```text
+A prison warden (Victor McLaglen) can either keep loot for his family or save an innocent youth (Jackie Cooper) condemned to die.
+```
+Decision: ______
+Notes: ______
+
+## Q4 – soldiers fight in a war (pool 12)
+### DOC 1 | doc_id 29 | The House with Closed Shutters
+```text
+During the American Civil War a young soldier loses his nerve in battle and runs away to his home to hide; his sister puts on his uniform, takes her brother's place in the battle, and is killed. Their mother, not wanting the shameful truth to become known, closes all the shutters (hence the film's title) and keeps her son's presence a secret for many years, until two boyhood chums stumble upon the truth.
+```
+Decision: ______
+Notes: ______
+
+### DOC 2 | doc_id 38 | For Her Sake
+```text
+The film is a period drama taking place right before the start of the American Civil War. A young Southern girl chooses between two suitors. She chooses the man who goes to fight Stars and Bars of the Confederacy whilst the rejected suitor goes to fight for the Union. During the war, the Confederate soldier is captured and brought before the Union officer who recognizes him as his rival. The Union man is cruel to his rival and tries to break his spirit with harsh treatment. The girl hears of his plight and becomes determined to rescue him. She evades the guards and gives her lover a file to free himself from the bars. Together they flee and are discovered in the final moments of their escape. One of the sentries shoots at the man, but his shot misses and the two flee on horseback.[1] The Union officer is enraged by the escape and tracks the pair to the girl's home just over the Federal line. He sets up guards around the house and enters alone to take them prisoner by his own hand. He makes his way through the house and breaks down the doors to find the man he wants. Upon finding the man, he does not arrest him - for the Confederate soldier is grief-stricken and bending over the body of his fiancée. The bullet the sentry shot at him instead took her life. Together the two rivals mourn her death, and the Union officer leaves without arresting his rival - for her sake.[1]
+```
+Decision: ______
+Notes: ______
+
+### DOC 3 | doc_id 42 | The Deserter
+```text
+The story concerns a soldier who deserts his regiment and encounters a wagon train of settlers. When finding an attack by American Indians is eminent, he returns to his unit in order to elicit help.
+```
+Decision: ______
+Notes: ______
+
+### DOC 4 | doc_id 170 | The Little American
+```text
+Karl Von Austreim (Jack Holt) lives in America with his German father and American mother. He notices a young lady, Angela More (Mary Pickford). As she is celebrating her birthday on the Fourth of July of 1914, she receives flowers from the French Count Jules De Destin (Raymond Hatton). They are interrupted by Karl, who also gives her a present. They soon battle for Angela's attention. To lose his competition, Count Jules arranges for Karl to be sent to Hamburg, where he will have to join his regiment. Angela is crushed when he announces he has to leave. The next day, Angela reads in the paper the Germans and French are at war and 10,000 Germans have been killed already.
+Three months pass by without a word from Karl. Karl is wounded in the fighting. Word spreads that Germany will sink any ship which is thought to be carrying munitions to the Allies. Angela is aboard one of those ships when it is hit. Angela saves herself by climbing on a floating table and begging the attackers not to fire on the passengers. Angela is eventually rescued.
+After weeks of ceaseless hammering from the German guns, the French fall back on Vangy. Angela arrives in Vangy as well to visit her aunt, only to discover she has died. The Old Prussians are bombing the city and Angela is requested to flee. However, she is determined to stay to nurse the wounded soldiers. Meanwhile, the Germans enter the chateau with the intention of getting drunk and enjoying themselves with the young women. A French soldier tries to help Angela escape, but she is unwilling to. He next asks her to let a French soldier spy on the Germans and inform the French via a secret hidden telephone. Angela is afraid, but gives them permission.
+The Germans are intent on raping Angela, who is the only person in the mansion not to be hidden. She reveals herself to be an American to save herself, but they do not believe her. Angela attempts to run away and hide, but is discovered by a German soldier who turns out to be Karl. Angela orders him to save the other women in the house, but Karl responds he cannot give orders to his fellow Germans. She realizes there is nothing she can do. With permission to leave the mansion, she witnesses the execution of the French soldiers. She is heartbroken and decides to go back in for revenge.
+Angela secretly calls the French with the hidden telephone and informs them that there are three gun holders near the chateau. The French prepare themselves and attack the Germans. The Germans realize someone is giving the French information and Karl catches Angela. He tries to help her escape, but they are caught. The commander orders that Angela be shot. When Karl tries to save her, he is to sentenced to be executed as well for treason. As the couple face death, the French bomb the mansion, enabling Angela and Karl to escape. They are too weak to run and collapse near a statue of Jesus. The next day, they are found by French soldiers. They initially want to shoot Karl, but Angela begs them to set him free. They eventually allow her to fly back to America with Karl by her side as a German prisoner.
+```
+Decision: ______
+Notes: ______
+
+### DOC 5 | doc_id 182 | Souls in Pawn
+```text
+As described in a film magazine review,[3] Sebastian Dore (Dearholt) is mysteriously murdered in front of his home, and his beautiful wife Liane (Kane) vows revenge on the murderer. To this end she becomes a German spy for Karl, Prince von Kondermarck (MacLean), but the two fall in love. At the outbreak of war Karl is called to Germany, and Liane opens her home to wounded French soldiers. She accidentally learns that Karl is the murderer of her husband and plans to turn him over to the police. Before he leaves, Karl produces letters showing that Sebastian had betrayed his sister, and explains that Sebastian was accidentally shot in a struggle. Liane and Karl escape together on his yacht.
+```
+Decision: ______
+Notes: ______
+
+### DOC 6 | doc_id 239 | Till I Come Back to You
+```text
+As described in a film magazine,[4] Yvonne (Vidor), the wife of German officer Karl Von Drutz (von Seyffertitz), is left in their Belgian home at the start of World War I. King Albert (Hall) stops at the house during his retreat where he finds little Jacques (Stone) playing soldier. The king tells him to be brave and wait "till I come back to you." America enters the war and Capt. Jefferson Strong (Washburn) is detailed to destroy the German storehouse containing their liquid fire supply. He pretends to be an escaped German soldier and hides in Yvonne's cottage, learns of the supplies, and directs the tunneling under the house. Von Drutz returns, finds Strong telephoning, and a terrific struggle ensues. Little Jacques takes a score of orphans from a nearby asylum and they escape through the tunnel. Strong saves the lives of the children but is arrested for disobedience, tried, and court martialed. Through the influence of King Albert he is saved from being shot. Yvonne, whose husband has been killed, finds consolation in Strong's love.
+```
+Decision: ______
+Notes: ______
+
+### DOC 7 | doc_id 266 | The Girl Who Stayed at Home
+```text
+As described in a film magazine,[3] younger son James "Jim" Grey (Harron) seeks to evade the draft for World War I and continue his adoration of cabaret singer Cutie Beautiful (Seymour), while older brother Ralph (Barthelmess) enlists and goes to France, where lives his sweetheart Atoline "Blossom" Le France (Dempster). The draft catches Jim and training makes a man out of him. When he is sent to France, Cutie promises to remain faithful. Monsieur Le France (Lestina), Blossom's father, is a Confederate from the American Civil War who now lives in France. The two brothers meet in the trenches. When Ralph and his patrol are caught in a shell hole behind German lines, Jim comes to the rescue. Blossom is threatened by a German officer, who is shot by another German soldier that she befriended. After additional adventures, the brothers return to their sweethearts, and Monsieur France swears allegiance to the American flag.
+```
+Decision: ______
+Notes: ______
+
+### DOC 8 | doc_id 888 | The Case of Sergeant Grischa
+```text
+Sergeant Grischa Paprotkin of the Imperial Russian Army has been captured by the Imperial German Army during World War I, and is interned in a Prisoner-of-war camp. When his chance comes to escape, he takes it, ending up staying with a young Russian refugee, Babka. However, after a time, he longs to return to his home in Russia. Babka, even though she has fallen in love with him, agrees to help him. Since he cannot travel under his real name, being an escaped POW, Babka obtains the credentials of a dead Russian soldier, Bjuscheff.
+After leaving Babka's, on his way back to his home in Russia, he stops at a friend of Babka's, who lives in Mervinsk. When a German soldier arrives at the house, Grischa hides in the basement. As he is about to leave, the soldier notices the Russian soldier's cap which Grischa has dropped on his way to the cellar. Grischa is captured, after which it is discovered that his false identity is that of a Russian spy, for which he is sentenced to execution.
+While in captivity, Grischa's real identity is uncovered, but the German command refuses to reverse his sentence. Babka and her friends make plans to help him escape once again, at the same time as a powerful general in the German army, von Lychow, hears about his case and decides to intercede on his behalf. Grischa refuses the help of Babka, putting his trust with von Lychow. When von Lychow meets with the German Commander-in-Chief, General Schieffenzahn, they argue over Grischa's case, von Lychow pleading for leniency, while Schieffenzahn wanting the execution to go forward as soon as possible. They end their argument without seeing eye-to-eye, but after von Lychow departs, Schieffenzahn changes his mind and sends an order to cancel the execution. However, a storm has caused the wires to be down, and the message never arrives. Grischa is executed by firing squad.
+```
+Decision: ______
+Notes: ______
+
+### DOC 9 | doc_id 1056 | Beyond Victory
+```text
+On the Western Front during World War I, an American battalion advances to the French town of Nevremont, where it is outflanked. Sergeant Bill Thatcher (Bill Boyd) is left in charge of a small rear guard of four men to cover the battalion's retreat before it is cut off. During heavy shelling, Bill tries to comfort his men after each is wounded. The first, "Bud" (Russell Gleason), relates his story of how he joined the military, leaving the family farm to enlist, despite his mother's pleas for him not to become involved in foreign conflicts. As he finishes his story, he dies.
+The second doughboy, Lew Cavanaugh (Lew Cody), is a New York playboy who used enlistment as a way to have a final night of pleasure with one of his conquests, never realizing that he would die on a French battlefield. The third American, the unsoldierly Jim Mobley (James Gleason), is not as badly wounded as the other two soldiers and tells his story of his wife's displeasure after he announces his intention to enlist and his own consternation at his inability explain to her why. Thatcher then relates his own story, where he was engaged to a German immigrant back in the United States but did not wed her due to their differences over the "Great War".
+Shortly after, the Germans attack again, during which Bill and Jim defend their position and blow up a bridge to cover the retreat of their battalion, but are badly wounded. A German soldier tries to bayonet the unconscious Bill but is stopped by another soldier. Both are captured and sent to a German hospital, where Bill is discovered by his erstwhile fiancé, Katherine (Lissi Arna). She saves his life by persuading the German doctor to allow Bill, slowly bleeding to death but not allowed a transfusion because too many German patients are in need of one, to be transfused with her blood. After the armistice, with Bill recovered and decorated along with Jim for the defense of Nevremont, they celebrate the end of the fighting with Katherine.
+```
+Decision: ______
+Notes: ______
+
+### DOC 10 | doc_id 1406 | Tom Brown of Culver
+```text
+A young man (Tom Brown) attends Culver Military Academy. He is the only son of a deceased soldier who won the Congressional Medal of Honor.
+```
+Decision: ______
+Notes: ______
+
+### DOC 11 | doc_id 1737 | Operator 13
+```text
+In the American Civil War, Union forces are reeling after their defeat in the Second Battle of Bull Run. The Pauline Cushman Players are performing for wounded soldiers at a Union military hospital. Pauline, a spy who works for Allan Pinkerton, recommends her close friend and fellow showgirl Gail to become a spy for the Union cause as Operator 13 (the previous Operator 13 having been caught and shot).
+Gail, disguised in blackface, accompanies Pauline south as her octaroon black maid. The Confederates become aware there is a spy in their midst, and Captain Gailliard is asked to help find out who it is. While washing General Stuart’s clothes, Gail hears he will attend a ball that night. At the ball, Captain Gailliard suspects that Pauline is a spy and finds evidence in her room. Pauline, trying to flee, is arrested and is to be a witness against Gail, who is later sentenced to death. Both women manage to escape and return to the Union lines.
+Pinkerton decides to use Gail to trap Gailliard, and as part of the plan, she jeers at a parade of Union soldiers and is thought to be a heroine in the Southern newspapers. Gail, as Anne Claibourne, is pardoned by Lincoln and heads south, where Captain Gailliard is attracted to her. However, Gail is later told by Stuart's groom, a fellow spy, that she is known to be a spy and she flees in a Confederate uniform. Gailliard grabs her horse, but she strikes him with a gun and rides off with the groom. Gailliard and others pursue them.
+The fugitives hide in an abandoned farmhouse. Gailliard finds her. Fortunately for her, a group of Union soldiers are nearby. When they spot the groom, still wearing a Confederate uniform, they shoot him. Gail and Gailliard watch undetected as a Confederate is executed by a Union firing squad. Gail tells Gailliard she loves him and refuses to betray him to the soldiers. Then the Confederates attack. In the fighting, Gail persuades Gailliard to slip away in the confusion and rejoin his side.
+The war effectively comes to an end when Robert E. Lee surrenders to Ulysses S. Grant at Appomattox Court House. Afterward, Gail and Gailliard reconcile.
+```
+Decision: ______
+Notes: ______
+
+### DOC 12 | doc_id 2278 | Wee Willie Winkie
+```text
+During the British Raj, Sergeant Donald MacDuff escorts Joyce Williams, an impoverished widow, and her young daughter, Priscilla, to a remote military outpost on the northern frontier of India, to live with her stern father-in-law, Colonel Williams. Along the way, they witness the capture of notorious rebel chief Khoda Khan. Soon, Priscilla, nicknamed 'Wee Willie Winkie' by MacDuff, wins the hearts of all the soldiers, especially her grandfather and MacDuff; even Khoda Khan is touched by her visits to cheer him up in his captivity. Meanwhile, her mother is courted by Lieutenant Brandes.
+Khoda Khan is rescued by his men in a daring night raid and a fight breaks out. MacDuff is fatally wounded while out on patrol. He passes away in the hospital while Priscilla sings "Auld Lang Syne" to him.
+Priscilla decides to persuade Khoda Khan to stop fighting when Mohammed-din, a soldier who is actually Khan's spy, smuggles her out of the base and takes her to the rebel mountain fortress. Khoda Khan is greatly pleased; he thinks that the colonel will bring his entire regiment in a hopeless attempt to rescue her.
+Colonel Williams halts his force out of range and walks alone to the entrance. A few of Khan's men start shooting at Williams, and Priscilla rushes to her grandfather's side. Impressed by the colonel's courage and overcome with empathy for the child, Khoda Khan orders his men to stop firing. He agrees to negotiate and the war ends.
+```
+Decision: ______
+Notes: ______
+
+## Q5 – a house appears to be haunted (pool 16)
+### DOC 1 | doc_id 319 | Haunted Spooks
+```text
+The action in Haunted Spooks centres around Harold's romantic problems. It is set in the South ("[go] down the Mississippi and turn to the right").
+The opening sequence has an uncle reading a telegram regarding a will. It tells him that his niece Mildred will inherit the house and plantation provided she lives there for a year with her husband. He tells his wife that they must scare them out of the house. A lawyer visits the niece to tell her of the will. She tells him she isn't married and he says he can resolve the problem.
+We then jump to Harold who is disappointed in love and vying for the attention of the Other Girl in rivalry with her other potential suitor. They compete to be first to ask her father for her hand in marriage. Harold wins but when he returns to the girl she is in the arms of yet a third man, so he gives up. He then tries, with notable lack of success, to commit suicide. Firstly using a gun he finds on a path, which turns out to be a water-pistol; then standing in front of a tram, which takes a sudden turn; then he ties a rock around his neck and jumps off a low bridge into a lake, but this fails as it is only inches deep; he then picks a second bridge, but lands in a boat; and finally stands in front of a car, which stops in time, but contains the lawyer from the earlier scene. He takes Harold to Mildred and arranges their marriage.
+They then drive off to the mansion, with some jokes en route: the gesticulating passengers in the car in front appear to be signalling right then left, preventing overtaking; the birds in the back seat pecking his head.
+They reach the mansion and the uncle plays a series of tricks to make the house appear haunted. A series of people appear in white sheets and covered in flour until the prank is uncovered. In a more unusual prank a pair of trousers walk on their own, having a little black boy inside. We see Harold's hair stand on end then fall.
+The film ends with the couple asking one another what their name is and entering the bedroom together.
+```
+Decision: ______
+Notes: ______
+
+### DOC 2 | doc_id 376 | The Haunted House
+```text
+Keaton plays a teller at a successful bank. Unbeknownst to him, the manager at the bank and his gang are planning on pulling off a robbery and hiding in an old house which they have rigged up with booby traps and effects to make it appear to be haunted. After a mishap that afternoon with Keaton getting glue all over the money and himself, he almost thwarts the gang's robbery but when the owner of the bank walks in and sees Keaton armed with a gun he assumes it was he who tried to rob it. Keaton flees and takes refuge in the old house; however, a troupe of actors from a theatre production are also in the house and are clad in their scary costumes (ghosts, skeletons etc) leading Keaton and the gang of robbers to believe the house actually is haunted. After Keaton has many encounters with the "ghosts" and the house's booby traps, he discovers the scam and the manager is revealed as being behind the robbery. As the manager is about to be taken away, he hits Keaton over the head and knocks him out before escaping. Next we see Keaton being awoken by two angels at the foot of a large stairway which he ascends all the way to Heaven. He asks Saint Peter to be let in but is denied and is sent all the way down to Hell. However, this is all revealed to be a dream sequence as Keaton regains consciousness in the house seconds later.
+```
+Decision: ______
+Notes: ______
+
+### DOC 3 | doc_id 543 | Phantom of the Opera
+```text
+The film opens with the debut of the new season at the Paris Opera House, with a production of Gounod's Faust. Comte Philippe de Chagny (John St. Polis) and his brother, the Vicomte Raoul de Chagny (Norman Kerry) are in attendance. Raoul attends only in the hope of hearing his sweetheart Christine Daaé (Mary Philbin) sing. Christine has made a sudden rise from the chorus to understudy of Mme. Carlotta, the prima donna. Raoul visits her in her dressing room during the performance, and makes his intentions known that he wishes for Christine to resign and marry him. Christine refuses to let their relationship get in the way of her career.
+At the height of the most prosperous season in the Opera's history, the management suddenly resign. As they leave, they tell the new managers of the Opera Ghost, a phantom who asks for opera box #5, among other things. The new managers laugh it off as a joke, but the old management leaves troubled.
+After the performance, the ballerinas are disturbed by the sight of a mysterious man in a fez (Arthur Edmund Carewe), who dwells in the cellars. Arguing whether or not he is the Phantom, they decide to ask Joseph Buquet, a stagehand who has actually seen the ghost's face. Buquet describes a ghastly sight of a living skeleton to the girls, who are then startled by a shadow cast on the wall. The antics of stagehand Florine Papillon (Snitz Edwards) do not amuse Joseph's brother, Simon (Gibson Gowland), who chases him off. Meanwhile, Mme. Carlotta (Virginia Pearson), the prima donna of the Paris Grand Opera, barges into the managers' office enraged. She has received a letter from "The Phantom," demanding that Christine sing the role of Marguerite the following night, threatening dire consequences if his demands are not met. Christine is in her dressing room at that moment, speaking to a phantom voice (which the audience sees as a shadow on a wall behind the dressing room.) The voice warns her that she will take Carlotta's place on Wednesday and that she is to think only of her career and her master.
+The following day, in a garden near the Opera House, Raoul meets Christine and asks her to reconsider his offer. Christine admits that she has been tutored by a divine voice, the "Spirit of Music," and that it is now impossible to stop her career. Raoul tells her that he thinks someone is playing a joke on her, and she storms off in anger.
+Wednesday evening, Carlotta is ill and Christine takes her place in the opera. During the performance, the managers go to Box 5 to see exactly who has taken it. The keeper of the box does not know who it is, as she has never seen his face. The two managers enter the box and are startled to see a shadowy figure seated there. They run out of the box and compose themselves, but when they enter the box again, the person is gone. In her next performance, Christine reaches her triumph during the finale and receives a standing ovation from the audience. When Raoul visits her in her dressing room, she pretends not to recognize him, because unbeknownst to those in the room, the phantom voice is present. Meanwhile, Simon Buquet finds the body of his brother, Joseph, hanging by the strangler's noose and vows vengeance. Raoul spends the evening outside her door, and after the others have left, just as he is about to enter, he hears the voice within the room. He overhears the voice make his intentions to Christine: "Soon, Christine, this spirit will take form and will demand your love!" When Christine leaves her room alone, Raoul breaks in to find it empty. Carlotta receives another discordant note from the Phantom. Once again, it demands that she take ill and let Christine have her part. The managers also get a note, reiterating that if Christine does not sing, they will present "Faust" in a house with a curse on it.
+The following evening, despite the Phantom's warnings, a defiant Carlotta appears as Marguerite. At first, the performance goes well, but soon the Phantom's curse takes its effect, backstage, causing the great crystal chandelier to fall down onto the audience. Christine runs to her dressing room and is entranced by a mysterious voice through a secret door behind the mirror, descending, in a dream-like sequence, semi-conscious on horseback by a winding staircase into the lower depths of the Opera. She is then taken by gondola over a subterranean lake by the masked Phantom into his lair. The Phantom introduces himself as Erik and declares his love; Christine faints, so Erik carries her to a suite fabricated for her comfort. The next day, when she awakens, she finds a note from Erik telling her that she is free to come and go as she pleases, but that she must never look behind his mask. In the next room, the Phantom is playing his composition, "Don Juan Triumphant." Christine's curiosity gets the better of her, and she sneaks up behind the Phantom and tears off his mask, revealing his hideously deformed face. Enraged, the Phantom makes his plans to hold her prisoner known. In an attempt to plead to him, he excuses her to visit her world one last time, with the condition that she never sees her lover again.
+Released from the underground dungeon, Christine makes a rendezvous at the annual masked-ball, which is graced with the Phantom in the guise of the 'Red-Death' from the Edgar Allan Poe short story of the same name. Raoul finds Christine and they flee to the roof of the Opera House, where she tells him everything that followed the chandelier crash. However, an unseen jealous Phantom perching on the statue of Apollo overhears them. Raoul plans to whisk Christine safely away to London following the next performance. As they leave the roof, the mysterious man with the fez approaches them. Aware that the Phantom is waiting downstairs, he leads Christine and Raoul to another exit.
+The following evening, Raoul meets Christine in her dressing room. She has heard the voice of the Phantom, who has revealed that he knows their plans. Raoul has arranged for a carriage and reassures her nothing will go wrong. During the performance, the Phantom kidnaps Christine off the stage during a blackout. Raoul rushes to Christine's dressing room, and meets the man in the fez, who reveals himself to be Inspector Ledoux, a secret policeman who has been studying Erik's moves as the Phantom since he escaped as a prisoner from Devil's Island. Ledoux reveals the secret door in Christine's room and the two men enter the catacombs of the Opera House in an attempt to rescue Christine. Instead, they fall into the Phantom's dungeon, a torture room of his design. Philippe has also found his way into the catacombs looking for his brother, and a clanging alarm alerts the Phantom to his presence in a canoe on the lake. Phillipe is drowned by Erik, who returns to find the two men in the torture chamber. Turning a switch, the Phantom subjects the two prisoners to intense heat; the two manage to escape the chamber by opening a door in the floor as they are about to perish. In the chamber below, the Phantom shuts a gate, locking them in with barrels full of gunpowder.
+The Phantom gives Christine a choice of two levers: one shaped like a scorpion and the other like a grasshopper. One of them will save Raoul's life, but at the cost of Christine marrying Erik, while the other will blow up the barrels in the chamber Raoul and Ledoux are trapped in, in effect destroying the Opera House and killing them all. Christine picks the scorpion, but it is a trick by the Phantom to "save" Raoul and Ledoux from being killed by drowning them. Christine begs the Phantom to save Raoul, promising him anything in return, even becoming his wife. At the last second, the Phantom opens a trapdoor in his floor through which Raoul and Ledoux are saved.
+A mob, led by Simon, infiltrates the Phantom's lair. As the clanging alarm sounds and the mob approaches, the Phantom attempts to flee with Christine in the carriage meant for Raoul and Christine. While Raoul saves Christine, the Phantom is pursued and killed by a mob, who throw him into the River Seine to finally drown. In a brief epilogue, Raoul and Christine are shown on their honeymoon in Viroflay.
+```
+Decision: ______
+Notes: ______
+
+### DOC 4 | doc_id 616 | The Cat and the Canary
+```text
+In a decaying mansion overlooking the Hudson River, millionaire Cyrus West approaches death. His greedy family descends upon him like "cats around a canary", causing him to become insane. West orders that his last will and testament remain locked in a safe and go unread until the 20th anniversary of his death. As the appointed time arrives, West's lawyer, Roger Crosby (Tully Marshall), discovers that a second will mysteriously appeared in the safe. The second will may only be opened if the terms of the first will are not fulfilled. The caretaker of the West mansion, Mammy Pleasant (Martha Mattox), blames the manifestation of the second will on the ghost of Cyrus West, a notion that the astonished Crosby quickly rejects.
+As midnight approaches, West's relatives arrive at the mansion: nephews Harry Blythe (Arthur Edmund Carewe), Charles "Charlie" Wilder, Paul Jones, his sister Susan Sillsby (Flora Finch) and her niece Cecily Young (Gertrude Astor), and niece Annabelle West. Cyrus West's fortune is bequeathed to the most distant relative bearing the name West: Annabelle. The will, however, stipulates that to inherit the fortune, she must be judged sane by a doctor, Ira Lazar (Lucien Littlefield). If she is deemed insane, the fortune is passed to the person named in the second will. The fortune includes the West diamonds which her uncle hid years ago. Annabelle realizes that she is now like her uncle, "in a cage surrounded by cats."
+While the family prepares for dinner, a guard (George Siegmann) barges in and announces that an escaped lunatic called the Cat is either in the house or on the grounds. The guard tells Cecily, "He's a maniac who thinks he's a cat, and tears his victims like they were canaries!" Meanwhile, Crosby suspects someone in the family might try to harm Annabelle and decides to inform her of her successor. Before he speaks the person's name, a hairy hand with long nails emerges from a secret passage in a bookshelf and pulls him in, terrifying Annabelle. When she explains what happened to Crosby, the family immediately concludes that she is insane.
+Alone in her assigned room, Annabelle examines a note slipped to her which reveals the location of the family jewels, fashioned into an elaborate necklace. She follows the note's instructions and soon discovers the hiding place, in a secret panel above the fireplace. She retires for the night, wearing the diamond-encrusted necklace and begins to toss and turn.
+While Annabelle sleeps, the same mysterious hand emerges from the wall behind her bed and snatches the diamonds from her neck. Once again, her sanity is questioned, but as Harry and Annabelle search the room, they discover a hidden passage in the wall and in it the corpse of Roger Crosby. Mammy Pleasant leaves to call the police, while Harry searches for the guard; Susan runs away in hysterics and hitches a ride with a milkman (Joe Murphy). Paul and Annabelle return to her room to search for the missing envelope, and discover that Crosby's body is missing. Paul vanishes as the secret passage closes behind him. Wandering in the hidden passages, Paul is attacked by the Cat and left for dead. He regains consciousness in time to rescue Annabelle. The police arrive and arrest the Cat, who is Charlie Wilder in disguise; the guard is his accomplice. Wilder is the person named in the second will; he hoped to drive Annabelle insane so that he could receive the inheritance.
+```
+Decision: ______
+Notes: ______
+
+### DOC 5 | doc_id 642 | The Red Mill
+```text
+Tina (Marion Davies) is the drudge of the Red Mill Tavern in Holland. She works hard and long hours, with her only company being a mouse, named Ignatz. Willem (George Siegmann) is the mean Tavern proprietor who catches her feeding the mouse. He is outraged and scares away the mouse and takes it out on Tina.
+Dennis Wheat (Owen Moore) is a foreigner who came to the Netherlands for the damsels. He was accompanied by his valet Caesar Rinkle (Snitz Edwards). One day, Tina notices and immediately falls in love with him. She sneaks out of the tavern to be closer to him and hears him saying he will judge an ice skating race. The winner of the race will be kissed by him.
+Tina decides to enter and wins. When Dennis is about to kiss her, Willem storms out and takes Tina with him. She later finds out Dennis is leaving town and becomes sad. Tina goes back to her hard working days and fantasizes about Dennis returning. Dennis returns in the spring and takes an interest in the Burgomaster's daughter Gretchen (Louise Fazenda), who is about to marry the Governor (William Orlamond) but actually is in love with Captain Jacop Van Goop (Karl Dane).
+Jacop sends Gretchen a letter, begging her to elope with him at night. Gretchen has to cross her overprotecting father if she wants to leave the house, and does not think there is any chance she will be able to leave the house. Tina, however, helps her escape successfully by dressing up like her and Gretchen dressing up like Tina. After Gretchen has left, Dennis sneaks into the house to meet the woman he noticed. He kisses Tina, thinking it is Gretchen.
+Gretchen goes back home when she is scared after Tina's mouse ran into her shoe. Meanwhile, Caesar overhears someone saying Gretchen will inherit her grandfather's estate the day she marries and immediately informs Dennis. Jacop climbs on a ladder leading to Gretchen's room to reunite with her. Dennis sees this and thinks Jacop is kissing the same girl he kissed. He is mad and throws a stone to him, making him fall off his ladder through the window of the tavern.
+Tina comes up, still dressed up as Gretchen, and tells Dennis Jacop was a relative and it was only a formal kiss. She promises to elope with him in the morning. The next day, Gretchen is forced to marry the governor. She begs Tina to save her, before she leaves with her father. Tina eventually scares everyone away with her mouse, and sneaks off with Gretchen. Gretchen is soon reunited with Jacop, but Tina is left being chased by both the wedding guests and the burgomaster.
+Willem finds her hiding in the tavern and locks her up in a mill, which is rumored to be haunted by ghosts. Tina is scared, but Dennis comes after her and protects himself with a gun. An accident causes him to shoot Tina in the back. They kiss and are happy, but find out Willem is after them with a shotgun. Dennis and Tina escape through a window and can now finally love each other carefree.
+```
+Decision: ______
+Notes: ______
+
+### DOC 6 | doc_id 713 | Our Dancing Daughters
+```text
+"Dangerous Diana" Medford (Crawford) is outwardly flamboyant and popular but inwardly virtuous and idealistic, patronizing her parents by telling them not to stay out late. Her friend Ann chases boys for their money and is as amoral as her mother.
+Diana and Ann are both attracted to Ben Blaine (Brown). He takes Diana's flirtatious behavior with other boys as a sign of lack of interest in him and marries Ann, who has lied about her virtues. Bea, a mutual friend of Diana and Ann, also meets and marries a wealthy suitor who loves her but is haunted by her past.
+Diana becomes distraught for a while about the marriage of her friends with questionable pasts. She decides to go away and Bea throws a party for her, which Ben declined to attend and made Ann decline as well. The same evening Ann hopes to meet up with her lover, Freddie, telling her husband she is going to see her sick mom. When her mom calls and Ben realizes Ann has lied to him yet again they get into an argument and Ann storms out to meet Freddie.
+Now alone, Ben decides to stop by the party where he and Diana realize their love for each other. Meanwhile, a drunk Ann follows Freddie into the party only to find Ben and Diana. She makes a drunken scene in which both Diana and Ben leave the party declaring their love but saying their goodbyes to each other.
+Bea's husband comes home to find Bea trying to get a drunken Ann home. As Ann is mocking cleaning ladies and her life (as her mom did), she stumbles and falls to her death down a flight of stairs. Headlines show Diana returning home after a lengthy time away and she and Ben are free to unite.
+```
+Decision: ______
+Notes: ______
+
+### DOC 7 | doc_id 859 | Weary River
+```text
+Jerry Larrabee (Richard Barthelmess) is framed by rival gangster Spadoni (Louis Natheaux) and sent to prison, where he is befriended by a kind and understanding warden (William Holden). Through the warden's patient influence, Jerry becomes interested in music and forms a prison band, broadcasting over the radio. Jerry's singing deeply moves his radio listeners and soon Jerry is given a pardon by the governor.
+Jerry pursues a singing career in vaudeville, billing himself as the Master of Melody, but constant whispers of "Convict!" from the audience disturb his concentration. Moving from job to job, Jerry is haunted by his past. With no hope of succeeding in music, Jerry returns to his old gang and takes up with his former sweetheart, Alice Gray (Betty Compson). As he prepares for a final confrontation with Spadoni, Alice gets in touch with the warden, who arrives on the scene in time to keep Jerry on the straight and narrow path. Jerry eventually becomes a radio star and marries Alice.
+```
+Decision: ______
+Notes: ______
+
+### DOC 8 | doc_id 890 | Check and Double Check
+```text
+Amos and Andy run the "Fresh Air Taxicab Company, Incorporated", so named because their one taxi has no top. Their old vehicle has broken down, causing a traffic jam. Stuck in the traffic jam are John Blair and his wife, who were on their way to meet an old family friend at the train station, Richard Williams. When the Blairs do not show up, he makes his own way to their house, where he meets their daughter, Jean, who was also his childhood sweetheart. The two reignite their old flame, much to the chagrin of Ralph Crawford, who has been attempting to woo Jean himself.
+That night, prior to attending a meeting at their lodge, the Mystic Knights of the Sea, they are hired to transport Duke Ellington and His Cotton Club band to a party being given at the Blair estate. While they are on their way, Richard is confiding to John Blair his feelings for his daughter, and also stating that he has no intention of pursuing Jean unless he can afford to start his own business to support them. After the death of his father, Richard's family lost all their money. He has come up to New York because his grandfather used to own a large home in Harlem, and he hopes to be able to find the deed to it, in order to sell it for the money needed to start his business. He thinks the deed must be hidden somewhere on the property itself. Unknown to Blair or Richard, is that Ralph is eavesdropping on their conversation.
+After his discussion with Blair, Richard runs into Amos and Andy, who used to work for his father down south, and they are all happy to see one another. Having delivered their fare, the two cab drivers rush back to town to attend their lodge meeting. The lodge has an annual tradition where a pair of members must spend a night in a haunted house in Harlem, and find a document labeled, "Check and Double Check". Once they find it, they are to replace it, in a different location, with their own version, for the lodge members to find the following year. The haunted house in question in none other than the house previously owned by Richard's grandfather.
+As Amos and Andy are searching for their document, Ralph is also in the house with several of his cohorts, searching for the deed, in order to thwart Richard's chances with Jean. Amos and Andy find their document, but then realize they did not bring any other paper to write their message on and secrete for their lodge brothers. In searching for something to write on, they stumble on the deed to premises. As they are about to write their message on the back, they are interrupted by Ralph and his friends, who believe that the two have found the deed. In the confusion which ensues, the cab drivers hand over what everyone believes is the deed, before they scamper out of the building. However, when they return to the lodge, they realize that they had given the Check and Double Check paper to Ralph, instead of the dead. They do not know the importance of the document they have, but they recognized Richard's grandfather's signature on it, and intend to deliver it to Richard the following day.
+After failing to find the deed, a heartbroken Richard leaves for the railway station, intending to return home. Amos and Andy arrive at the Blair house too late to give him the deed, but race to the station and are able to hand over the deed just before Richard's train leaves. Now with the deed, Richard can sell the house, open his business, and marry Jean.
+```
+Decision: ______
+Notes: ______
+
+### DOC 9 | doc_id 1253 | Broken Lullaby
+```text
+Haunted by the memory of Walter Holderlin, a soldier he killed during World War I, French musician Paul Renard (Phillips Holmes) confesses to a priest (Frank Sheridan), who grants him absolution. Using the address on a letter he found on the dead man's body, Paul then travels to Germany to find his family.
+As anti-French sentiment continues to permeate Germany, Dr. Holderlin (Lionel Barrymore) initially refuses to welcome Paul into his home, but changes his mind when his son's fiancée Elsa identifies him as the man who has been leaving flowers on Walter's grave. Rather than reveal the real connection between them, Paul tells the Holderlin family he was a friend of their son, who attended the same musical conservatory he did.
+Although the hostile townspeople and local gossips disapprove, the Holderlins befriend Paul, who finds himself falling in love with Elsa (Nancy Carroll). When she shows Paul her former fiancé's bedroom, he becomes distraught and tells her the truth. She convinces him not to confess to Walter's parents, who have embraced him as their second son, and Paul agrees to forego easing his conscience and stays with his adopted family. Dr. Holderlin presents Walter's violin to Paul, who plays it while Elsa accompanies him on the piano.
+```
+Decision: ______
+Notes: ______
+
+### DOC 10 | doc_id 1438 | Before Dawn
+```text
+Dying gangster Joe Valerie (Frank Reicher) reveals the hiding place of a million dollars in loot to his physician Dr. Cornelius (Warner Oland). The sinister Austrian doctor has designs on the money, but must first outwit detective Dwight Wilson (Stuart Erwin) and clairvoyant Patricia Merrick (Dorothy Wilson). The setting is an eerie, possibly haunted house in small town America, where the stash is hidden, and the bodies begin piling up.
+```
+Decision: ______
+Notes: ______
+
+### DOC 11 | doc_id 1439 | Berkeley Square
+```text
+In 1784, shortly after the United States wins its independence, American Peter Standish (Leslie Howard) sails from New York to England to marry his cousin. Upon hearing of a Frenchman crossing the English Channel in a balloon, Peter regrets that he will not be able to see the marvels the future has in store.
+In 1933, his descendant, also named Peter Standish (Leslie Howard again), unexpectedly inherits a house in Berkeley Square, London. He becomes increasingly obsessed with his ancestor's diary, causing his fiancée Marjorie Frant (Betty Lawford) great concern. When they have tea with the American ambassador (Samuel S. Hinds), Peter confides to the diplomat with eager anticipation his conviction that he will be transported back 149 years at 5:30 that day. Peter is convinced that all he needs to do is follow his ancestor's diary, since he already knows what happens, from reading it.
+He rushes home, and just as he opens the door, he is indeed back in 1784, taking the place of the earlier Peter Standish just as he arrives at the house, then owned by his relations, the Pettigrews. Lady Ann (Irene Browne), and her grown offspring, Tom (Colin Keith-Johnston), Kate (Valerie Taylor) and Helen (Heather Angel) are there to greet him. The Pettigrews, being in desperate financial straits, are anxious for Kate to marry the wealthy American. Peter is determined not to alter the future he has read about, until he sees Helen for the first time. He tries to fight his attraction to her, but ultimately fails. Helen, meanwhile, is being pressed by her mother to marry Mr. Throstle (Ferdinand Gottschalk), but, Helen has determined, even before Peter's arrival, not to marry. She later confesses to Peter, that she had been dreaming of him, before she saw him.
+As time goes on, Peter keeps inadvertently giving offense with his unfamiliarity with 18th century customs. People also begin to fear him, as he blunders and speaks of things which have not yet taken place. For example, when he commissions Sir Joshua Reynolds to paint his portrait, he praises another Reynolds work by name, one the painter has only just begun. Kate becomes convinced that Peter is demonically possessed and breaks their engagement. Helen, however, is sympathetic to his difficulties, and falls in love with him.
+Helen eventually presses Peter for an explanation of his "second sight", which he has only hinted at. Though he refuses to speak openly, she somehow sees in his eyes visions of his modern world, with all its horrors as well as its marvels, and guesses the truth. Knowing he has become disillusioned, living among ghosts born 149 years before his time, and desperately unhappy with the day-to-day realities of her era (including a lack of hygiene and plumbing, and not bathing regularly in what he calls a "filthy little pigsty of a world"), she urges him to return to his own time. He wants to stay with her regardless of the consequences, but in the end, he does go back to 1933.
+When he visits Helen's grave, he learns that she died on June 15, 1787 at the age of 23. Marjorie comes to see him, worried about his sanity because he has been saying that he is from the 18th century. Peter believes his ancestor had switched places with him. He tells her he cannot marry her. Peter is consoled by the epitaph on Helen's grave, and her conviction that they will be together, "not in my time, nor in yours, but in God's".
+```
+Decision: ______
+Notes: ______
+
+### DOC 12 | doc_id 1664 | The Ghost Walks
+```text
+On a stormy night, a theatrical producer, his secretary, and playwright Prescott Ames are stranded when their car skids off the road and gets stuck. The three take refuge in the nearby home of Dr. Kent, a friend of Ames. One of Kent's patients, who is staying at the house, is acting strangely, and the others in the house tell the newcomers that she is behaving this way because it is the anniversary of her husband's murder. At dinner, the group begins exchanging accusations about the murder, when suddenly the lights go out, and soon afterwards comes the first in a series of mysterious and fearful events.
+The producer thinks all the strange occurrences are part of a ploy to get him to produce a play for Ames. In a great line, one of the other characters exclaims "These fools think we are putting on a play for their benefit!"
+The usual homespun collection of storm effects, sliding panels, bumps in the night and mysterious prowlings. The standard mixture of comedy and terrors, The Ghost Walks is more competently staged than scripted.
+```
+Decision: ______
+Notes: ______
+
+### DOC 13 | doc_id 1784 | The Witching Hour
+```text
+While Jack Brookfield (John Halliday) runs a gambling gathering at nighttime in his Kentucky house, his daughter Nancy (Judith Allen) is frequently visited by and becomes engaged to young Northern architect Clay Thorne (Tom Brown). His mother (Olive Tell), an old friend of Brookfield's, arrives from Baltimore to save her son from the vice of gambling, but when Brookfield shows her her son and his daughter in the garden, she is delighted. Brookfield announces to the gentlemen that for that evening the gambling is over early, due to a feeling he has.
+After everybody has left, Brookfield's old friend (and customer) Lew Ellinger (Richard Carle) proposes to play poker. But Brookfield answers he is not a gambler. Ellinger deals the cards anyway. To his astonishment, Brookfield tells him exactly what he has in his hands. When it is repeated a second time, Brookfield tells him that he cannot tell what cards he has if Ellinger doesn't look at them. When this second time he tells again the card Ellinger has, Ellinger asks Brookfield how he does it. Brookfield does not know how he does it, but he does not gamble because of this gift, which saddens Ellinger.
+Meantime, the police chief (Frank Sheridan) gathers his men to raid Brookfield's house. When they arrive, however, they can find no trace of gambling activity.
+After Nancy turns in for the night, Clay becomes terrified when he sees a cats-eye ring (collateral put up by Lew) on Brookfield's finger. This causes Brookfield to question Clay's manhood.
+Afterward, Brookfield receives a visit from Frank Hardmuth (Ralf Harolde). Hardmuth has a grudge against him and is determined to show that he is the boss of the town. When Hardmuth states he is good enough for Nancy, Brookfield punches him and tells him that one day a man will come in his office and shoot him. Clay overhears him. Brookfield tells him, after Hardmuth leaves, that his fear is absurd. He hypnotizes the young man without realizing it.
+Judge Martin Prentice (Guy Standing) is Brookfield's last visitor that night. Brookfield finds in him an understanding person concerning his gift. Prentice warns him to be more careful about hypnotizing people.
+Clay goes to Hardmuth's office and shoots him dead, without knowing what he is doing. His loved ones search for a defense attorney, but nobody takes hypnotism seriously or believes it is grounds for a defense. Finally, they think of Judge Prentice, who is retired, but would certainly understand how to manage the case. Prentice does not want to take the case, but the ghost of Margaret Price (Gertrude Michael), Mrs. Thorne's mother and Prentice's love, persuades him to change his mind. The trial goes badly for the defense; even the testimony of Dr. von Strohn (Ferdinand Gottschalk), an eminent expert in hypnosis, cannot turn the tide. Finally, in desperation, Prentice has Brookfield hypnotize the openly skeptical jury foreman (William Frawley) into shooting the district attorney (the gun has blanks). The jury reaches the verdict "not guilty", and Clay is a free man.
+```
+Decision: ______
+Notes: ______
+
+### DOC 14 | doc_id 2321 | A Christmas Carol
+```text
+On Christmas Eve in 19th-century London, Fred is sliding on ice on a sidewalk. He meets Peter and Tim Cratchit, sons of his uncle Ebenezer's clerk, Bob Cratchit. When Fred reveals who he is, the boys take off in terror. Fred soon arrives at the counting-house of his miserly maternal uncle, Ebenezer Scrooge. After declining an invitation from his nephew to dine with him on Christmas, Scrooge dismisses two gentlemen’s collecting money for charity. That night, Scrooge reluctantly allows his employee Bob Cratchit to have Christmas off with pay but orders him back all the earlier the day after. Later on, Bob accidentally knocks off Scrooge's hat with a snowball. Scrooge removes Bob from his position, withholding a week's pay to compensate for his ruined hat as well as demanding a shilling to make up the difference. Bob spends the last of his wages on food for his family's Christmas dinner. In his house, Scrooge is confronted by the ghost of his deceased business partner, Jacob Marley, who warns Scrooge to repent his wicked ways or he will be condemned in the afterlife as Marley was. He tells Scrooge he will be haunted by three time-traveling spirits.
+At one o'clock, Scrooge is visited by the youthful Ghost of Christmas Past, who takes him back in time to his early life. Scrooge is shown his unhappiness when he was left to spend the holidays alone at school, and his joy when his sister, Fran, came to take him home for Christmas. The spirit reminds Scrooge that Fran, dead for some years, is the mother of his nephew. Scrooge begins a successful career in business and money lending as an employee under Fezziwig.
+At two o'clock, Scrooge meets the merry Ghost of Christmas Present, who shows Scrooge how others keep Christmas. At a church service, Fred and his fiancée, Bess, are seen as happy and in love. The couple must wait to marry because of Fred's financial circumstances, and the spirit observes that perhaps they will not marry at all and their love may end, just how Scrooge lost his unnamed fiancée in his youth. Scrooge is then shown the Cratchit home. Despite wearing a cheery manner for his family's sake, Bob is deeply troubled by the loss of his job, though he confides in no one except his daughter Martha. The spirit hints that Bob's youngest son, Timothy "Tiny Tim", will die of his unknown illness by the same time next year if things do not change.
+At three o'clock, the Ghost of Christmas Yet to Come arrives, appearing as a silent, cloaked figure. The spirit shows Scrooge what will happen if he does not change. Scrooge discovers Tiny Tim is dead and his family mourns for him. Scrooge also discovers that his own death will not be mourned. Scrooge promises to repent and returns home.
+Awakening in his own bed on Christmas Day, Scrooge is now a changed man. He orders a boy in the street below his window to buy a turkey for him, meaning to take it to the Cratchits. Running into the two men who petitioned him for charity the evening before, Scrooge gives a large donation. He visits Fred and makes him his new partner, then goes to the Cratchit house where he rehires Bob and increases his wages.
+```
+Decision: ______
+Notes: ______
+
+### DOC 15 | doc_id 2383 | Mother Carey's Chickens
+```text
+Mr. Carey (Ralph Morgan), a captain in the United States Navy, dies during the Spanish–American War. His wife Margaret, daughters Nancy and Kitty and sons Gilbert and Peter are left behind. They are now on their own with only Capt. Carey's pension for income. The family moves into a series of ever-smaller rented houses while Mrs. Carey works in a textile mill. When she is injured, they lease a broken down mansion for a year at a nominal fee, and invest the captain's small life insurance payment to fix it up into a boarding house. Both daughters fall in love, Kitty with a local teacher and Nancy with Tom Hamilton (Frank Albertson), the son of the absentee owner.
+When the Hamiltons put the house up for sale, the family is given an eviction order by Tom Hamilton, a doctor who wants the money from the sale to study in Europe. However, fate intervenes and Tom is called to save Peter from a serious illness, then falls in love with Nancy. The new owners, the Fullers, move in to force the family to vacate. The Careys and their beaus then try to scare off the Fullers by telling them the house is haunted, and making assorted spooky noises at night, hoping they will leave.[2]
+```
+Decision: ______
+Notes: ______
+
+### DOC 16 | doc_id 2421 | That Certain Age
+```text
+Alice Fullerton is the 15-year-old daughter of newspaper publisher Bill. She becomes involved with a group of boy scouts, who is led by Ken Warren. Ken wants to put on a show to raise money in order to go to scout camp. Alice helps him out with giving him permission to use the family home to rehearse. She is very helpful to them and is eventually given permission to be a part of the act. Meanwhile, Bill offers the house to reporter Vince Bullit, who intends on finishing an article in peace and quiet. Alice fears for her new friends being kicked out of the house and decides to try to scare Vincent away.
+She tries to scare Vincent by pretending the house is haunted by evil ghosts. However, Vincent sees through the hoax and confronts Alice. She tells him the whole truth. Vincent sympathizes with them and decides to leave the house, but Bill doesn't want him to. Alice changes her mind when she discovers Vincent is ill. She takes care of him and develops a crush. Ken, who has a crush on Alice, becomes jealous and tries to infuriate her by replacing her with singer Mary Lee.
+When an upcoming party is announced, Alice is determined to buy Vincent an expensive gift. She sells some of her stuff and buys a cigarette lighter. At the night of the party, she secretly borrows a dress from her mother to look older. She demands her to take her dress off. Enraged, Alice refuses to talk to anyone. Ken tells Vincent and Alice's parents that she is in love with Vincent. Alice's mother tries to discourage Alice, but she is determined to marry him.
+At the night of the party, Alice's mother tells a lie to discourage her daughter. She tells Alice Vincent is married to a reporter called Grace Bristow. Alice finally gives up her crush and is allowed to take over the part in the show when Mary Lee becomes ill.
+```
+Decision: ______
+Notes: ______
+
+## Q6 – a kidnapping leads to a rescue (pool 17)
+### DOC 1 | doc_id 16 | The Adventures of Dollie
+```text
+On a beautiful summer day a father and mother take their daughter Dollie on an outing to the river. The mother refuses to buy a gypsy's wares. The gypsy tries to rob the mother, but the father drives him off. The gypsy returns to the camp and devises a plan. They return and kidnap Dollie while her parents are distracted. A rescue crew is organized, but the gypsy takes Dollie to his camp. They gag Dollie and hide her in a barrel before the rescue party gets to the camp. Once they leave the gypsies and escapes in their wagon. As the wagon crosses the river, the barrel falls into the water. Still sealed in the barrel, Dollie is swept downstream in dangerous currents. A boy who is fishing in the river finds the barrel, and Dollie is reunited safely with her parents.
+```
+Decision: ______
+Notes: ______
+
+### DOC 2 | doc_id 17 | The Black Viper
+```text
+A thug accosts a girl as she leaves her workplace but a man rescues her. The thug vows revenge and, with the help of two friends, attacks the girl and her rescuer again as they're going for a walk. This time they succeed in kidnapping the rescuer. He is bound and gagged and taken away in a cart. The girl runs home and gets help from several neighbors. They track the ruffians down to a cabin in the mountains where the gang has trapped their victim and set the cabin on fire. A thug and Rescuer fight on the roof of the house.
+```
+Decision: ______
+Notes: ______
+
+### DOC 3 | doc_id 205 | Friend Husband
+```text
+As described in a film magazine,[1] Dorothy Dean (Kennedy), a young woman opposed to marriage, is shocked to find that under the terms of a wealthy aunt's will she is compelled to wed in order to inherit the estate. She advertises for a man who will go through the marriage ceremony and become her husband for a consideration and then leave her. Her lawyer has difficulty in obtaining a suitable young man when Dorothy mistakes Don Morton (Fellowes), a law student working in the office, for an applicant and a wedding is arranged. Don falls in love with the willful miss and kidnaps her. Leaving her at a cabin on an island, he returns to the mainland. The cabin is the rendezvous of thieves, and when Don discovers that the gang is going back to the shack he swims the river, rescues Dorothy after a hard fight with the gang and turns them over to the police. Dorothy then accepts her "husband friend" as her real husband.
+```
+Decision: ______
+Notes: ______
+
+### DOC 4 | doc_id 285 | The Roaring Road
+```text
+As described in a film magazine,[3] "Toodles" Walden (Reid), an automobile salesman who works for a sporty old automobile distributor J. D. Ward (Roberts), has racing ambitions and is in love with Ward's daughter Dorothy (Little). The old man does not propose to give her up for five years and overreaches in an attempt to stimulate the young man with feigned complaints. They part company, but Ward is in despair when three racing machines are damaged in a train wreck.
+Toodles buys the wreckage and assembles one complete car with the aid of his mechanic. With this car Toodles wins an important race, then holds up Ward for an increase in pay. There are just a few days left for a record to be broken between Los Angeles and San Francisco, and after Toodles is arrested for speeding, Ward has him released as part of his plot to break this record. Ward kidnaps his own daughter, and Toodles comes to the rescue and breaks the record, and also wins Dorothy.
+```
+Decision: ______
+Notes: ______
+
+### DOC 5 | doc_id 362 | The Adventures of Tarzan
+```text
+Tarzan rescues Jane from Arab slave-traders after they have been marooned in Africa. They return to the cabin where his parents lived before their death. Jane is captured by Queen La of Opar, taken to that hidden city, and is to be made a sacrifice. Tarzan rescues her and they escape. Nikolas Rokoff and William Cecil Clayton, the usurper to Tarzan's title of Lord Greystoke, learn that Jane has a map to the city (which contains fabulous riches in exotic jewels), tattooed onto her back. They kidnap her and attempt to loot the city. Tarzan braves many perils, finally rescues Jane, defeats the villains and escapes La's amorous clutches.
+```
+Decision: ______
+Notes: ______
+
+### DOC 6 | doc_id 832 | Seven Footprints to Satan
+```text
+Jim and Eve, a young society couple, are kidnapped on the eve of Jim's departure for Africa and brought to a mansion that is home to a strange and glamorous Satanic cult.
+```
+Decision: ______
+Notes: ______
+
+### DOC 7 | doc_id 852 | Trent's Last Case
+```text
+A leading financier is found dead at his home, leading amateur detective Philip Trent to investigate the case.
+```
+Decision: ______
+Notes: ______
+
+### DOC 8 | doc_id 970 | Oh Sailor Behave
+```text
+An American newspaper reporter named Charlie Carroll (Charles King) is sent to Venice to interview a Romanian general, who is played by Noah Beery. While in Venice Charlie falls for a young heiress named Nanette Dodge (Irene Delroy). When Charlie is unable to get an interview with the Romanian general, a local siren named Kunegundi (Vivien Oakland), who is the general's favorite helps him. Meanwhile, Nanette learns that her sister is being blackmailed by Prince Kasloff of Russia (Lowell Sherman), to whom she wrote some incriminating letters. Nanette attempts to vamp the Prince in order to obtain the love letters. The Prince, however, tricks her and demands that Nanette marry him if she wants to save her sister. After being repeatedly rebuked by Nanette, the prince hires the Romanian general (Noah Beery) to kidnap her and force her into marriage. Charlie, thinking she has eloped, consoles himself with Kunegundi (Vivien Oakland) and almost marries her until he realizes the truth about Nanette and that she has been kidnapped by the Prince. Charlie sets out to rescue her and when the Prince shows up disguised as the general he shoots Prince Kasloff. Charlie and Nanette are happily reunited.
+Ole Olsen and Chic Johnson provide comic relief that is completely unrelated to the main story. They play the part of two American sailors stationed in Naples who attempt to find a wooden-legged thief who has robbed the navy storehouse in Venice. Louisa, a local siren (played by Lotti Loder) leads them on and embroils them in trouble.
+```
+Decision: ______
+Notes: ______
+
+### DOC 9 | doc_id 1259 | Chandu the Magician
+```text
+For three years, Frank Chandler has studied eastern magic with the Yogis in India and is now known by his new identity, Chandu. He now has the power to teleport, astral project, mesmerize, as well as project illusions. With these supernatural abilities he has been entrusted by his teacher to "go forth with his youth and strength to conquer the evil that threatens mankind." Chandu is sent to Egypt to deal with an Egyptian megalomaniac known as Roxor, played by Bela Lugosi. Roxor kidnaps Chandu's brother-in-law, Robert Regent, an inventor who has developed a death ray whose beams reach half way round the world. The evil Roxor plots to use the ray to aid his plans for world domination. Chandu must utilise all his psychic abilities to rescue his brother-in-law, and also his sister and their children, whom Roxor has kidnapped in a plot to force Regent into revealing the secrets of his death ray. Chandu's sweetheart Egyptian Princess Nadji is also kidnapped, leaving Chandu with the quandary whom to rescue first. Using his Yogi abilities, Chandu makes daring escapes, including one from a submerged sarcophagus. Eventually he succeeds in rescuing everyone and mesmerizing Roxor long enough to destroy both the death ray and the villain's entire lair.[citation needed][3]
+```
+Decision: ______
+Notes: ______
+
+### DOC 10 | doc_id 1404 | Three on a Match
+```text
+Three women who went to the same elementary school, Mary (Joan Blondell), Ruth (Bette Davis), and Vivian (Ann Dvorak), meet again as young adults after some time apart. They each light a cigarette from the same match and discuss the superstition that such an act is unlucky and that Vivian, the last to light her cigarette, will be the first to die.
+Mary is a show girl who has established stability in her life after spending some time in a reform school, while Ruth works as a stenographer. Vivian is the best off of the three, married to successful lawyer Robert Kirkwood (Warren William) and with a young son Robert Jr. (Buster Phelps), but she has grown dissatisfied with her life. Just before she is about to leave on an ocean cruiser with her son, Mary comes along with two men going to a party on the ship, before it leaves. Gambler Michael Loftus (Lyle Talbot) one of the two men flirts around with Vivian and persuades her to run away with him.
+Vivian and Michael Loftus run a very shabby life, so that Mary concerned about Vivian's neglect of her son, tells Robert (nearly mad about the disappearance of his son) where to find his boy. Mary and Ruth are very fond of Junior so that Robert proposes to Mary and hires Ruth to look after the child. Mary and Robert marry the same day his divorce from Vivian becomes final.
+Meanwhile, Vivian's money runs out and Michael owes $2,000 to gangster Ace (Edward Arnold), who tells him to pay up or else. Desperate, Michael tries to blackmail Robert by threatening to inform the press about Mary's criminal background. When that does not work, he kidnaps Robert's boy. However, Vivian scrawls a message in lipstick on her nightgown and throws herself out the window of the fourth-floor apartment where she and her son are being held, leading to the child's rescue.
+```
+Decision: ______
+Notes: ______
+
+### DOC 11 | doc_id 1639 | Come On Marines!
+```text
+"Lucky" Davis, a ladies' man and a devil-may-care U.S. Marine sergeant, is leading a Marine squadron on an expedition through a Philippine jungle where an outlaw bandit is leading a guerrilla-war rebellion. Their assignment is to rescue a group of children from an island mission that has been cut off from all communication. When they arrive, they get a bit of a surprise when Davis discovers that the "children" are a group of 18- to 25-year-old girls blissfully bathing in a pool while awaiting rescue.
+```
+Decision: ______
+Notes: ______
+
+### DOC 12 | doc_id 1697 | Let's Talk It Over
+```text
+A sailor rescues a young heiress who is apparently drowning. Little does he know she was only pretending to catch the eye of another man.
+```
+Decision: ______
+Notes: ______
+
+### DOC 13 | doc_id 1719 | Miss Fane's Baby Is Stolen
+```text
+Despite the dramatic story elements of child kidnapping, the overall tone of the film mixes comedy and drama. Madeline Fane (Wieck) is a busy and successful actress who is fiercely devoted to her two-year-old son. One day, little Michael disappears from his crib. Miss Fane avoids speaking to the police at first, then calls upon both law enforcement and her legions of fans for help. One of them, impoverished Molly Prentiss (Brady) who is also a single mother, comes to the rescue.
+```
+Decision: ______
+Notes: ______
+
+### DOC 14 | doc_id 1997 | Captain Calamity
+```text
+A penniless ship's captain is taking a passenger ashore after their voyage. The passenger throws a gold coin in the ocean that he says has been bad luck to him as it was a gift from his ex-fiancee. The Captain sends one of his men, an experienced underwater diver, to successfully retrieve it. The passenger explains that is a gold Spanish doubloon and the Captain is more than welcome to it.
+Going ashore, the Captain decides to have some fun by telling stories indicating that he discovered four chests full of the coins, which were pirate treasure. The news spreads throughout the island and leads to kidnapping, torture, murder and an attack on the Captain's ship.
+```
+Decision: ______
+Notes: ______
+
+### DOC 15 | doc_id 2277 | We Who Are About to Die
+```text
+A man is kidnapped by mobsters after quitting his job, then wrongly arrested, tried, and sentenced to death for murders they committed. A suspicious detective thinks he's innocent and works to save his life.
+```
+Decision: ______
+Notes: ______
+
+### DOC 16 | doc_id 2336 | Everybody's Doing It
+```text
+Bruce Keene works in the advertising department of Beyers and Company, which produces cereal, among other things. His heavy drinking conflicts with his work output. He and his fiancé, Penny Wilton, who also works in the advertising department, believe that a boost in the sales of Beyers' cereal can come about if Keene draws a series of pictograms to be printed on the cereal boxes over a 30-week period. Customers who solve all 30 pictograms will be eligible to compete for a $100,000 prize. Willy Beyers, the company president, agrees to the concept, and the contest is launched.
+The contest is very successful, but Keene tires of creating a new pictogram in the waning weeks of the contest. He resumes his heavy drinking in bars. Wilton fears for her fiancé's future, hires a small-time hood, Softy Blane, to feign Keene's kidnaping so that while in the countryside he will finish the series of pictograms. Blane works for Steve Devers, a gangster who has taken an interest in manipulating the contest in order to win the $100,000. Blane doublecrosses Wilton, and really kidnaps Keene, taking him to Devers' hideout.
+Keene works in captivity to expose his kidnappers by drawing pictograms that tell of his situation that are sent to Beyers. Wilton understands the clues, and uses them to puzzle out where Keene is being held. She leads the police to the hideout, and after a shootout, Keene is rescued. Reunited with his fiancé, he promises to reform his drinking ways and marries Wilton.
+```
+Decision: ______
+Notes: ______
+
+### DOC 17 | doc_id 2366 | Kidnapped
+```text
+In 1747, David Balfour's evil uncle arranges for him to be kidnapped and sent to sea where he meets exiled Alan Breck. The two make their way back to Scotland and justice.
+```
+Decision: ______
+Notes: ______
+
+## Q7 – a lawyer takes part in a murder trial (pool 17)
+### DOC 1 | doc_id 272 | Heart o' the Hills
+```text
+Jason Honeycutt (Harold Goodwin) is a young boy who lives with his stepfather chief Steve Honeycutt (Sam De Grasse) at the ancestral Honeycutts' home. One day the chief is looking for the 13-year-old mountain girl Mavis Hawn (Mary Pickford), who is shooting bullets in the woods. Mavis desires revenge after a few gang members attacked her home and shot and killed her father. One of her only friends is geologist and school teacher John Burnham (Fred Warren). He suggests she get an education instead of learning to use a gun.
+Chief Honeycutt visits Mavis' widowed mother Martha Hawn (Claire McDowell) and flirts with her. Meanwhile, Mavis is fishing at a pond near her home with Jason. He reveals his stepfather is manipulating Martha into granting him her land. When a group of planters and capitalists come to town intending to exploit mountain coal lands, Mavis scares them away with her gun. She and Jason later run into the rich aristocrat Gray Pendleton (John Gilbert) and his sweetheart Marjorie Lee (Betty Bouton), who are looking for the town.
+Back at home, Mavis is disappointed Steve is still there. Later that night, Mavis visits a party and meets Gray for the second time. He flirts with her, which makes Jason jealous. Gray forces himself up to Mavis, which makes her upset and angry. She leaves the party and finds out her mother has left her to marry Steve. She decides to marry as well and proposes to Jason. However, they soon find out they are too young.
+When word hits town that a man named Morton Sanders (Henry Hebert) is planning to take over the city, some of the inhabitants, including Mavis, threaten him to force him go away. Later that night, Morton is found dead and the police are looking for everyone who was involved. The police visits the Hawn house, but Mavis' grandfather (Fred Huntley) forces them to go away. While holding them off with his shotgun, Mavis packs her things and goes to hide in the forest. The next day, John Burnham visits her and convinces her to go to trial to prove her innocence.
+In court, the lawyer of the other party demands for her to be hanged. The town folks try to defend her by all admitting they have shot Morton. Mavis is discharged and finally decides to go to school. Mr. Burnham, Gray and Marjorie are all pleased with Mavis' decision. Jason however, becomes jealous again when she starts hanging out with Gray at school and leaves her.
+Six years pass. Mavis has been adopted by the rich Colonel Pendleton (W.H. Bainbridge). One day she receives a letter from her mother, announcing she is getting old and will most likely die soon. She decides to visit her mother and finds out Steve killed her father. He has become violent and takes it out on Martha. Mavis tries to help her and shoots Steve. Martha survives the incident and takes Mavis in to live with her. Mavis is reunited with a grown-up Jason and they marry.
+```
+Decision: ______
+Notes: ______
+
+### DOC 2 | doc_id 712 | On Trial
+```text
+A man is put on trial for the murder on his best friend. A young attorney wants to become successful and decides to defend him. However, he is very inexperienced.
+```
+Decision: ______
+Notes: ______
+
+### DOC 3 | doc_id 748 | The Argyle Case
+```text
+A wealthy man is shot just as he reaches for the phone to call for the police. Suspicion falls on his ward (Lila Lee) as he has intended to change his will, which had left his entire estate to her, to share it equally with his nephew. The nephew, who is in love with Lee, calls in a private detective, who eventually finds it is the lawyer who is the criminal.
+```
+Decision: ______
+Notes: ______
+
+### DOC 4 | doc_id 764 | Coquette
+```text
+Norma Besant, daughter of a Southern doctor, is an incorrigible flirt and has many suitors. Her father Dr. Besant (John St. Polis) favors Stanley (Matt Moore), who is taken with Norma. However Norma has met a simple man named Michael Jeffrey (Johnny Mack Brown) who she has fallen madly in love with. Dr. Besant disapproves of Michael and orders Norma to never see him again. Norma gives him their word, then promptly plans to marry Michael in 6 months, when he's made 'good in the hills' so he can buy her a home in the valley.
+A few months pass and Michael sneaks down from the hills to see Norma at a Country Club dance. Wanting more time alone they sneak off to Michael's mother's cabin. According to Norma they made coffee and talked all night about the future. She returns home the next day at 4am. However someone has spotted the couple and begun to spread rumors around town destroying Norma's reputation. Michael is furious and vows he will ask her father for her hand in marriage immediately.
+Dr. Besant is furious and a heated verbal exchange takes place with Michael leaving, vowing to run away with Norma as soon as possible. Dr. Besant orders Norma to her room and leaves, pistol in hand. As Norma's brother tries to distract her Stanley arrives, telling Norma that Michael was fatally wounded by her father.
+Norma runs to Michael's cabin where he dies in her arms. Dr. Besant's lawyer friend arrives begging Norma to lie to the police to save her father's life. Norma refuses, but later as the trial wears on she changes her mind. She takes the stand and lies about Michael, trying to save her father. Norma breaks down under cross examination and her father comes to comfort her on the witness stand. As he tells her she does not have to lie anymore, he spots the gun on the evidence table.
+After comforting Norma, Dr. Besant approaches the bench and confesses his guilt, saying he has done wrong and is willing to pay the price. He then takes the gun and kills himself in front of the court. Later we see Stanley waiting for Norma, who has been in the judge's chambers. He offers to walk her home, but Norma refuses, saying she would like to walk home alone.
+```
+Decision: ______
+Notes: ______
+
+### DOC 5 | doc_id 798 | The Kiss
+```text
+Irene (Greta Garbo) is a young woman unhappily married to an older gentleman; to add to her woes, she is in love with a young lawyer, André (Conrad Nagel). Unable to find a solution to continue their romance, they stop seeing each other. Irene starts spending her time with young Pierre (Lew Ayres), the son of her husband's business associate, who is infatuated with her. When Pierre leaves for college, he begs her for a goodbye kiss. After a chaste kiss, Pierre steals another – as Irene's husband takes notice. A murder mystery and trial ensue.
+```
+Decision: ______
+Notes: ______
+
+### DOC 6 | doc_id 808 | Madame X
+```text
+Jacqueline Floriot (Chatterton) is thrown out into the street without any money by her jealous husband Louis (Lewis Stone) when he discovers she had been carrying on an affair. She is not even allowed to see their four-year-old son, and sinks into depravity. Twenty years later, she has become the mistress of Laroque (Ullrich Haupt), a cardsharp. When he finds out that her husband is now the Attorney General, Laroque decides to blackmail him. Desperate to shield her son from her disgrace, she shoots and kills her lover.
+By chance, the lawyer assigned to her turns out to be her own son, on his first case. He is puzzled and frustrated when she refuses to defend herself in court. During the trial, her husband shows up in support of his son. When she sees that he recognizes her and is about to speak out, she makes an impassioned plea, not for mercy, but for understanding of what drove her to murder. As she had intended, the hidden message silences Louis. When Jacqueline faints from the strain, she is carried into a private chamber. There, she kisses her still-unaware son and dies.
+```
+Decision: ______
+Notes: ______
+
+### DOC 7 | doc_id 995 | Scarlet Pages
+```text
+In the prologue to the film (taking place in 1911) we learn that, being unable to care for her baby, Mary Bancroft (Elsie Ferguson), had to give her up for adoption. Years later (in 1930), we find Bancroft as a successful female lawyer in New York. She refuses to marry District Attorney John Remington (John Halliday), because she doesn't want to tell him about her unfortunate past.
+Bancroft and Remington go to a nightclub one night where Nora Mason (Marian Nixon) works as a singer and dancer. Nora Mason is actually Bancroft's biological daughter but neither of them knows it. Although Nora is tired of the work she is doing and wants to settle down and marry Robert Lawrence (Grant Withers), her adoptive "father" Dr. Henry Mason (played by Wilbur Mack) has other plans for her. Dr. Mason wants to sell Nora to Gregory Jackson (William B. Davidson), who promises to star Nora in a show that will bring in lots of money, as long as she gives herself to Jackson.
+When Nora hears of this sordid deal from the lips of Dr. Mason, she kills him with a gun her adoptive "mother"(Charlotte Walker) has recently bought. Lawrence, with a friend who is an acquaintance of Bancroft's, goes to the office of Bancroft to ask her to defend Nora. At first reluctant, Bancroft finally decides to take the case. Nora at first refuses to tell the reasons for killing her adoptive father Dr. Mason until it comes out in court that she has been adopted. Nora then informs the jury the entire details of what had occurred prior to the murder; it is obliquely stated that she had been molested by Dr. Mason. When Bancroft finds out her client is actually her own daughter she passes out in court. Nora is acquitted and eventually forgives her real mother for abandoning her as a child.
+```
+Decision: ______
+Notes: ______
+
+### DOC 8 | doc_id 1179 | The Sea Ghost
+```text
+Navy Lieutenant Greg Winters (Alan Hale) is found guilty by a court-martial for pausing briefly to prepare to rescue survivors of the Alatania, a torpedoed ship, rather than attacking immediately the submarine responsible. As a result, he is sidelined for the rest of World War I.
+In 1925 New Orleans, lawyer Henry Sykes (Clarence Wilson) hires now civilian Captain Winters for a salvage job on behalf of Evelyn Inchcape (Laura La Plante). Sykes insists on using his own deep sea diver to retrieve something from none other than the Alatania. After a box is brought up, Winters confronts the diver, who turns out to be Karl Ludwig, the commander of the submarine for whom Winters has been searching. He puts Ludwig in the brig, though he soon escapes.
+Then Winters goes to see Sykes and Inchcape. Inchcape's wealthy uncle and cousin lost their lives aboard the Alatania. Winters reports he has recovered two wills, one leaving a million dollar estate to Inchcape, the other to the cousin, whom Sykes implies is still alive. Now, after seven years, the uncle can be declared legally dead. Winters is willing to split the money with either party. Despite his professed indifference to Inchcape's beauty and her loathing of men in general, when they are alone, he gives her the first option. She despises him, but he tears the will in her favor in two and gives her half. Later, he sees Sykes at his office and, while pretending to bargain, learns that the cousin is actually dead; Sykes intended to produce an imposter.
+Sykes bribes Winters' first mate and some men to betray him. When Winters goes to settle accounts with Ludwig, he is ambushed and knocked out (though Ludwig has no part in it). Sykes kidnaps Inchcape and sets sail on Winters' ship. In a cabin, Sykes attempts to force himself on Inchcape, but she is rescued by Ludwig. They have a talk. Meanwhile, Winters, accompanied by his friend, ineffectual upper class lawyer Percy Atwater (Claud Allister), boards the ship and subdues the crew.
+Then he gets his long-awaited bout with Ludwig. Just as Winters is about to choke the life out of his hated foe, Inchcape shows him a letter in which Ludwig's sweetheart informs him that she will be sailing on the Alatania. Ludwig received it after the sinking. Winters acknowledges that Ludwig has suffered enough and lets him go.
+Afterward, Winters forces Sykes to marry him and Inchcape, before having the lawyer tossed overboard.
+```
+Decision: ______
+Notes: ______
+
+### DOC 9 | doc_id 1408 | Two Against the World
+```text
+Lawyer Dave Norton offers a settlement for the destitute family of a man killed while working for the Hamilton family firm. The upper-class, wealthy Hamiltons gather to decide what to do. They all either vote to fight it in court or, in many cases, simply ignore it. "Dell" Hamilton is an irresponsible socialite who does the latter. However, she and Dave are attracted to each other, despite their very different philosophies of life. He takes her to lunch, and she invites him to an elegant party.
+At the party, he receives a cold reception from the rest of the family, who consider him far beneath them, but he astonishes them when it is revealed that his family belongs to their own social class. Bob, Adele's drunkard brother, remains hostile, however, and lies, telling Dave that Dell invited him only to make a fool of him. Dave storms out.
+The next day, Dell interrupts an unhappy meeting at Dave's office. She overhears Dave tell his client, Mrs. Polansky, that the Hamiltons' lawyers can postpone the case indefinitely. When the client wonders who will feed her hungry children, Dell gives her $100 and promises her the same every month for as long as the case takes.
+One night, Vic Linley wins a great deal of money from Bob. When Dell pleads with Vic to go easy on her brother, he reveals that he is interested in her, having just broken off an affair with her married sister Corinne. Later, Bob finds a vanity case with the Hamilton family seal under a pillow in Vic's bedroom. He assumes it belongs to Dell (rather than Corinne). When he accuses Dell, she pretends it is true in order to protect her sister. Furious and drunk, Bob goes back to Vic's place. Dell chases after him, but is too late. Bob shoots and kills Vic in the elevator. The siblings quickly leave the scene.
+Unaware that Bob is the killer, District Attorney Mills agrees to keep the Hamilton name out of the scandal, but public opinion and newspaper reporter Segall will not let the case be forgotten. Blaming Dave for the uproar, Mills forces the lawyer to take over the case as a newly appointed deputy district attorney by threatening to ruin his career. Dell, however, believes he took the job to further his ambitions.
+By bad luck, the doorman recognizes Dell when she leaves Dave's office, and she is put on trial. When she is called to the witness stand, however, Dave cannot bring himself to cross examine her too closely and accepts her unconvincing story. However, the doorman catches her in a lie, and the truth mostly comes out (except for Corinne's part in it). Bob is acquitted for defending his sister's honor, and Dell and Dave get back together.
+```
+Decision: ______
+Notes: ______
+
+### DOC 10 | doc_id 1516 | The Kiss Before the Mirror
+```text
+A lawyer (Morgan) fears his own wife (Carroll) might be having an affair while he defends a cuckolded wife-killer.
+```
+Decision: ______
+Notes: ______
+
+### DOC 11 | doc_id 1535 | Midnight Mary
+```text
+The story begins with an indifferent Mary Martin (Young) sitting in a courtroom, on trial for murder. As the jury leaves to deliberate her fate, the story flashbacks on Mary's hard life as a woman living in a large city of the 1930s, as well as on the two lusty men—a gangster, Leo Darcy (Cortez), and a lawyer, Tom Mannering, Jr. (Tone)—with whom she is involved.[1]
+```
+Decision: ______
+Notes: ______
+
+### DOC 12 | doc_id 1544 | No Other Woman
+```text
+Anna (Irene Dunne) yearns to escape from Pittsburgh and tells her boyfriend, steelworker Jim Stanley (Charles Bickford) that she will never marry a steelworker, but he changes her mind. After their marriage, however, she does not abandon her dream; she gets as much money as she can and runs a boarding house to build up their savings.
+When her friend Joe (Eric Linden) discovers a way to make a permanent dye out of the waste products of the steel mill, she sees her chance. Despite his initial opposition, Jim supports his wife. He tells Joe that he can either sell his invention to the mill owners or they can go into partnership and manufacture the dye themselves. Joe chooses the latter, and Jim builds up the business and becomes extremely rich. Anna resides in a mansion with their young son, Bobbie.
+On a business trip to New York City, Jim is attracted to golddigger Margot (Gwili Andre) and they begin an affair. When Anna finds out, she confronts her husband. He says he loves Margot and wants a divorce, but Anna refuses to give him one, forcing him to take her to court.
+At the trial, several bribed witnesses claim that Anna herself has a lover. Under the relentless questioning of Jim's lawyer, Bonelli (J. Carrol Naish), she breaks down in tears. When she learns that she will lose custody of Bobbie, Anna desperately claims that Jim is not the boy's father. This claim causes Jim to admit he paid his servants to perjure themselves and is sentenced to jail. While in prison, his business is wiped out by the scandal and he is left penniless.
+When he is released after a year, he is too ashamed to go see his wife. He returns to work in the steel mill, but she finds and embraces him.
+```
+Decision: ______
+Notes: ______
+
+### DOC 13 | doc_id 1580 | The Story of Temple Drake
+```text
+Temple Drake, a frivolous young woman from a prominent Mississippi family, is raped and forced into prostitution by Trigger, a backwoods bootlegger, after Trigger shoots and kills a boy who tries to protect her. Another backwoodsman is charged with the murder. When Temple tries to leave Trigger, he becomes angry and is apparently about to assault her, so she grabs his pistol and shoots him, then flees back home to her family. An idealistic lawyer eventually persuades Temple to tell the truth about the first murder on the witness stand and save the defendant's life, even though her testimony will disgrace herself. According to Pre-Code scholar Thomas Doherty, the film implies that the deeds done to her are in recompense for her immorality in falling into a relationship with the gangster, instead of fleeing him.[2]
+The relatively upbeat ending of the film is in marked contrast to the ending of Faulkner's novel Sanctuary, in which Temple perjures herself in court, resulting in the lynching of an innocent man.
+```
+Decision: ______
+Notes: ______
+
+### DOC 14 | doc_id 1632 | Charlie Chan in London
+```text
+When a young English man is convicted of murder and sentenced to hang, his sister and her fiancé, convinced of his innocence, ask visiting detective Charlie Chan to investigate the crime and find the real murderer. In order to solve the mystery, he must visit a lavish country manor house in England where the suspects vary from the housekeeper to a lawyer. Events soon indicate that the murderer is still actively trying to avoid capture, but Charlie Chan must set a trap to reveal the criminal's identity.
+```
+Decision: ______
+Notes: ______
+
+### DOC 15 | doc_id 1718 | Midnight
+```text
+The movie begins at the murder trial of Ethel Saxon, a woman who shot her lover in a crime of passion. During the trial, Edward Weldon, the jury foreman, asks the defendant a question, which essentially leads to a guilty verdict and a death sentence for her.
+The rest of film takes place on the evening of the execution, mostly in the Weldon home. Edward is dealing with the consequences of his role as foreman, and his daughter Stella is upset by the departure of her gangster boyfriend, Gar Boni, whom she met during the trial. The evening culminates at midnight as the switch is pulled at the death house and a gun is fired in a parked car. Moments later, Stella returns home, admitting that she has shot Gar Boni.
+```
+Decision: ______
+Notes: ______
+
+### DOC 16 | doc_id 2118 | Valiant Is the Word for Carrie
+```text
+Carrie Snyder (Gladys George) is a prostitute, who is forced out of the fictional southern town of Crebillon, after forming a friendship with a young boy named Paul (Jackie Moran), whose dying mother (Janet Young) is unable to protest against her son visiting such a woman. After Carrie has left town Paul runs away from his abusive father (John Wray), and meets a girl named Lady (Charlene Wyatt) who has run away from a burning trainwreck, not wanting to go back to the people she was with. Carrie comes back for Paul and ends up taking Paul and Lady to New York with her. Carrie gets an apartment and starts a successful chain of laundry stores. Eventually they become very rich and Lady (Arline Judge) grows very attracted to Paul (John Howard). However Paul feels obligated to take care of a young woman named Lili (Isabel Jewell) whose brother's death he caused (the brother had been pushing Paul to try to get on the train, but when Paul pushed back, the train door closed with the brother on the outside with his coat stuck in the train door, causing him to get dragged along with the train and his legs to be run over). Lilli pretends to love Paul because he is rich, which Carrie is able to see, but which Paul does not. She devises a plan to make Lilli leave, if she will bribe some people to help get Lilli's true love out of jail, she will leave Paul. They go to break the man out of jail, but they are caught. Lilli is shot dead and Carrie gets sent to jail. An old lawyer friend (Harry Carey) vows to fight for her freedom, but Carrie decides to plead guilty, because she doesn't want Lady to know about her past (her life as a prostitute would be dragged out in court if her case went to trial) and also because she fears that this damage to her reputation would also be bad for the reputation of the children. The lawyer ends by remarking to Paul's employer (Dudley Digges) that, "valiant is the word for Carrie".
+```
+Decision: ______
+Notes: ______
+
+### DOC 17 | doc_id 2152 | Confession
+```text
+"In a European city in the year 1930," 17-year-old music student Lisa Koslov (Bryan) sees her mother off at the train station, and as she is leaving, is handed an envelope containing two tickets to a piano concert she suspects come from a well-dressed man she thinks may be stalking her. Her friend Hildegard persuades her to attend the concert and realizes the man is the pianist himself, the renowned Michael Michailow (Rathbone). On Lisa's behalf, Hidegard accepts Michailow's dinner invitation to Lisa when she has misgivings. There he suavely pleads his loneliness and begs to see her the next day. When she goes to her conservatory lessons instead, she discovers that he has lied to the professor to insinuate himself as her tutor. Michialow kisses Lisa, who despite awareness that the situation is unsavory, responds to the kiss.
+The third day, when her mother returns, Michialow calls Lisa at home and persuades her to sneak out. He takes her to a seamy cabaret to continue his patient seduction where he won't be recognized. During a suggestive number sung by tawdry chanteuse Vera Kowalska (Francis), the couple are illuminated in a spotlight as Michailow again kisses Lisa. Vera and Michialow recognize one another and she faints from shock. He tries to leave hastily with Lisa, but Vera shoots him dead. At her trial Vera confesses to the murder but refuses to disclose her motive. As the lawyers are making their closing speeches, her newly discovered suitcase is brought as evidence before the presiding judge (Crisp). When he orders it opened to attempt to determine if it contains mitigating evidence, Vera abruptly decides to give a full statement to the court if the suitcase is not opened and the courtroom cleared of all witnesses and spectators.
+Vera reveals that in 1912 she was a young diva in Warsaw appearing in an opera composed by Michialow, a womanizer who claimed to be madly in love with her. She left the company to marry soldier Leonide Kirow (Hunter), and three years later was a mother with a husband at war. At her doctor's advice, Vera attended a charity ball, where she was reunited with her old company, including Michailow. He lured her to a party at his apartment, where she became drunk and passed out. The next morning, while pondering how to tell her husband before gossip reached him, he returned from the front as an amputee, and out of a sense of guilt she remained silent. Michailow bombarded her with letters begging to see her, which she hid from Leonide without answering them, until one day she went to Michailow to warn him to stop. Leonide followed her, and thinking the worse, sued her for adultery. Michialow fled to avoid testifying on her behalf, and she was found guilty, losing custody of her daughter.
+For fifteen years, reduced to being a cheap singer, Vera searched Europe for Leonide (who had changed his name to Koslov and disappeared) and her child. When she at last located them (the day of the shooting), she learned that Leonid has been dead three years and that he had remarried. Her daughter, who is Lisa, has no idea that the second wife is not her real mother. Vera's suitcase contains papers proving her statement, and she testified to prevent them from being read in open court, to save Lisa's reputation and her relationship with the woman she believes is her mother. When open session resumes, all the parties avoid any mention of the details, and while Vera is found guilty, her sentence is mitigated and Lisa is left unaware of the truth.
+```
+Decision: ______
+Notes: ______
+
+## Q8 – a king or queen faces a political crisis (pool 12)
+### DOC 1 | doc_id 91 | Neptune's Daughter
+```text
+The daughter of King Neptune takes on human form to avenge the death of her young sister, who was caught in a fishing net. However, she falls in love with the king, the man she holds responsible.
+```
+Decision: ______
+Notes: ______
+
+### DOC 2 | doc_id 445 | When Knighthood Was in Flower
+```text
+Mary Tudor, Queen of France (Marion Davies), the younger sister of King Henry VIII (Lyn Harding), falls in love with commoner Charles Brandon, 1st Duke of Suffolk (Forrest Stanley). There are other plans for Mary, however; she is supposed to make a politically strategic marriage to the elderly King Louis XII of France (William Norris). Brandon is framed for murder, but Mary, disguised as a boy, helps him to escape. Henry tracks down his sister and her lover at a Bristol Inn, and Mary agrees to wed the French king if Brandon's life is spared. After Brandon is exiled, Mary goes ahead with the wedding, but King Louis, in his attempt to prove he is lively enough for such a pretty young bride, drops dead. His nephew and heir to the throne, Francis (William Powell), wants to wed Mary, but Brandon comes to the rescue. When Henry discovers that his sister and Brandon have married, he remarks, "I should have consented in the first place, and saved us all this trouble."
+```
+Decision: ______
+Notes: ______
+
+### DOC 3 | doc_id 508 | Three Weeks
+```text
+The Queen of Sardalia is in a bad marriage with the brutal King Constantine II. She decides to get away from her normal life for a period and goes on vacation to Switzerland. There, she meets Paul Verdayne. They have an affair, which lasts for three weeks.[5]
+```
+Decision: ______
+Notes: ______
+
+### DOC 4 | doc_id 518 | Confessions of a Queen
+```text
+The King of Illyris (Lewis Stone) marries a neighboring princess (Alice Terry), who finds out he has a mistress, Sephora (Helena D'Algy). Revolted, she turns to Prince Alexei (John Bowers) for friendship. Turmoil increases as a revolution demands the abdication of the King and the Queen opposes this decision.
+```
+Decision: ______
+Notes: ______
+
+### DOC 5 | doc_id 704 | The Man Who Laughs
+```text
+In 1690's England, King James II sentences his political enemy, Lord Clancharlie, to death in an iron maiden. Clancharlie's son, Gwynplaine, is disfigured with a permanent grin by comprachico Dr. Hardquannone, so that he will "laugh forever at his fool of a father". When the comprachicos are exiled, Gwynplaine is deserted. He discovers a blind baby girl, Dea, who has also been abandoned. Together, they are taken in by the mountebank Ursus.
+Years later, a now-adult Gwynplaine has become The Laughing Man, the freak show star of a traveling carnival. He and Dea have also fallen in love; he remains distant, believing himself unworthy of her affection due to his disfigurement, although she cannot see it. Meanwhile, the jester Barkilphedro, who had been involved in Lord Clancharlie's execution, is now attached to the court of Queen Anne. He discovers records that reveal Gwynplaine's lineage and rightful inheritance. That estate is currently possessed by sexually aggressive vamp Duchess Josiana.
+Queen Anne grants Gwynplaine his peerage and a seat in the House of Lords, and orders Josiana to marry him in order to restore the proper ownership of the estate. Josiana, interested in the estate and perversely attracted to Gwynplaine's disfigurement, attempts to seduce him. Ultimately, he rejects her advances, renounces his title, and refuses the Queen's order of marriage. He escapes, pursued by guards in a chase punctuated by swordplay. At the docks, he meets back up with Dea and Ursus, and rejoins them as they set sail away from England.
+```
+Decision: ______
+Notes: ______
+
+### DOC 6 | doc_id 723 | The Singing Fool
+```text
+After years of hopeful struggle, Al Stone (Jolson) is on his way. "I'm Sittin' on Top of the World", he sings to an appreciative speakeasy crowd. But, as Al discovers, getting there is one thing. Staying there is another. Singing waiter Stone gets his huge break on a magical night when his song wows a big-time producer and a gold-digging showgirl he fancies. Broadway success and marriage follow, but sure enough, hard times are on the way. Al's fickle wife abandons him, taking the beloved son he calls Sonny Boy with her. Heartbroken, Al becomes a devastated loner until friends from the speakeasy that launched his career rescue him from a life on the streets. Soon, Al is back in lights. But another crisis awaits: Sonny Boy is in the hospital and dying.
+```
+Decision: ______
+Notes: ______
+
+### DOC 7 | doc_id 936 | Kismet
+```text
+Hajj, a rascally beggar on the periphery of the court of Baghdad, schemes to marry his daughter to royalty and to win the heart of the queen of the castle himself.
+```
+Decision: ______
+Notes: ______
+
+### DOC 8 | doc_id 1174 | The Royal Bed
+```text
+Princess Anne (Mary Astor) plans to run away with Freddie Granton (Anthony Bushell), the commoner secretary of her father, King Eric VIII (Lowell Sherman), once her domineering mother, Queen Martha (Nance O'Neil), has left for a vacation in America. Anne is therefore aghast when the Marquis of Birten (Alan Roscoe) brings news that he has negotiated her political marriage to Prince William of Grec (Hugh Trevor), a man she has never even met. Dismissing Anne's vehement protests, the Queen is delighted, a feeling not shared by Anne's loving but ineffectual father.
+Meanwhile, the Premier and General Northrup (Robert Warwick) warn that a revolution is brewing. He wishes to execute large numbers of political prisoners, but cannot without the King's signature. The Queen wholeheartedly approves of these stern measures. The King promises to attend to it, but after Northrup and the Queen leave, he orders his secretary to misplace the death warrants. Led by Laker (Carrol Naish), the rebels rise up after Northrup gets Parliament to grant him dictatorial powers. Anne seizes the opportunity to try to flee with Granton, with her father's approval. However, when she believes that the King is in real danger, she refuses to leave him.
+Doctor Fellman (Frederick Burt), a moderate rebel leader, comes to see the King to demand his abdication, but agrees to stop the fighting in favor of negotiation. Then Northrup insists he is in charge now and laughs in derision when the King claims the people are stronger than Northrup's army and navy. Next to arrive is Prince William. Despite his admission that he dislikes Anne, he is prepared to do his duty and go through with the wedding. Then Fellman and Laker show up. The King surprises Northrup by dismissing him from his service and putting Fellman in charge, ordering him to set up general elections as soon as possible.
+The Queen, newly returned from America with a much-needed loan, tells her husband in private that she knew the whole revolution was a bluff to force Northrup from power. The King has one last deception planned (of which she is unaware). After she leaves for the wedding, he has Granton brought to him. He speedily marries Anne and Granton and sends them on their way to "exile" in France.
+```
+Decision: ______
+Notes: ______
+
+### DOC 9 | doc_id 1178 | Scandal Sheet
+```text
+Newspaper editor Mark Flint cares about only two things, reporting a big story, no matter whose life it adversely affects, and Edith, his wife. He is unaware that Edith, bored by him, has been having a romantic affair with Noel Adams, a banker.
+Adams gives a 24-hour deadline to Edith to leave her husband or end the affair. He books passage on a steamship and packs his bags. But after a crisis develops that could ruin his bank, Flint finds out, confronts Adams and, seeing his luggage, mistakenly believes Adams is fleeing the country. He prints the story without giving Adams a chance to manage the crisis at the bank.
+Although his journalistic coups please Franklin, the newspaper's owner, Flint is asked by Franklin if he would be willing to publish a photograph that would hurt a colleague. Flint says yes, whereupon Franklin shows him a picture of his wife and Adams together. An enraged Flint murders Adams, turns himself in and is sentenced to Sing Sing, where he ends up running the prison's newspaper.
+```
+Decision: ______
+Notes: ______
+
+### DOC 10 | doc_id 1342 | My Pal, the King
+```text
+Tom Reed's (Tom Mix) famous traveling Wild West show performs in Alvonia, a small European country, where the child king, ten year old Charles V (Mickey Rooney), neglects his duties because of his interest in the show. After a discussion with Tom, Charles decides that he should treat his subjects fairly, which does not please Count De Mar (James Kirkwood) who has been in control of the country and wants to tax the people heavily. He plots with the Dowager Queen (Clarissa Selwynne) to kidnap Charles and his tutor, Dr. Lorenz (Wallis Clark), and throws them in a dungeon, and suggests to Lorenz that he kill Charles and then kill himself. Tom learns from Charles' aunt, Princess Elsa (Noel Francis) that the king is missing, and Tom manages to track him to the fortress where the king is imprisoned. Tom's cowboys and the count's men fight, and the count ends up drowning to death. Tom then rescues the king and his tutor, and Charles promises to always treat his people well.
+```
+Decision: ______
+Notes: ______
+
+### DOC 11 | doc_id 1560 | Queen Christina
+```text
+Queen Christina of Sweden (Greta Garbo) is very devoted to her country and the welfare of her people. As queen, Christina favors peace for Sweden. At one point in the film, she argues for an end to the Thirty Years' War, saying:
+Christina, who first took the throne at age six upon the death of her father in battle, is depicted as so devoted to both governing well and educating herself that she has spurned any kind of serious romance or marriage despite pressures from her councilors and court to marry her hero-cousin Karl Gustav (Reginald Owen) and produce an heir. One day, in an effort to escape the restrictions of her royal life, she sneaks out of town, disguised as a man, and ends up snowbound at an inn, where she has to share a bed with also stranded Spanish envoy Antonio (John Gilbert) on his way to the capital. After befriending, and upon revealing that she is a woman, then sharing the same bed, the two fall in love; however, she still has not revealed that she is the queen. After a few idyllic nights together, Christina and Antonio are compelled to part, but Christina promises to find him in Stockholm – which she does, when the Spaniard presents his embassy to the Queen, whom he recognizes as his lover. Antonio is angry as he has come to present an offer of marriage from the King of Spain to Queen Christina and feels that his loyalty to the king has been compromised. She makes clear that she will not accept the king's proposal, and Christina and Antonio patch up their differences.
+When Count Magnus (Ian Keith), who wants the Queen's affections for his own, riles up the people against the Spaniard, Christina abdicates the throne, nominating her cousin Karl Gustav as her successor while declining to marry him. She leaves Sweden to catch up with Don Antonio who has just left for a neighboring country, but she finds him gravely wounded from a sword duel he had with Magnus, which he lost. Antonio dies in her arms. She resolves to proceed with her voyage to Spain where she envisions residing in Antonio's home on the white cliffs overlooking the sea.
+```
+Decision: ______
+Notes: ______
+
+### DOC 12 | doc_id 2062 | Mary of Scotland
+```text
+Mary (Katharine Hepburn), by assuming her throne as Queen of Scotland, strikes terror into the heart of Queen Elizabeth I (Florence Eldridge). After languishing in jail for 18 years at Elizabeth's command, Mary is offered a pardon if she will sign away her throne. Will she accept the deal, or die instead?[6]
+```
+Decision: ______
+Notes: ______
+
+## Q9 – cowboys work on a ranch (pool 13)
+### DOC 1 | doc_id 154 | Bucking Broadway
+```text
+As described in a film magazine,[3] Cheyenne Harry (Carey), one of the cowboys on a ranch in Wyoming, falls in love with Helen (Malone), his boss's daughter. She decides to elope to the city with Captain Thornton (Pegg), a wealthy visitor to the ranch from New York. Cheyenne and Helen's father (Wells) are downhearted. Cheyenne, devastated by the loss of his fiance, decides to go to the city to rescue her, and finds Thorton giving a dinner party in a hotel about to announce his engagement to Helen. As the dinner progresses Helen discovers the true nature of Thornton and endeavors to escape from him. Cheyenne comes to her rescue and, with the assistance of some cowboys, clean up the place, leaving Cheyenne and Helen reunited.
+```
+Decision: ______
+Notes: ______
+
+### DOC 2 | doc_id 960 | Montana Moon
+```text
+Joan Prescott (Joan Crawford) is a vacuous and flirtatious daughter of the wealthy Montana rancher, John Prescott (Lloyd Ingraham). On the train, Joan's sister, Elizabeth (Dorothy Sebastian) tells her she's in love with Jeff (Ricardo Cortez). Jeff is more smitten with Joan and kisses her. Joan then impulsively gets off at the next whistle stop, where she meets Larry (Johnny Mack Brown), a Texas cowboy. He is a rancher on John Prescott's land, and does not know who Joan is. He expresses dismay at how spoiled Prescott's daughters are. Joan conceals her identity, refusing to say her name. She tells him to think of something he loves and call her that, and he chooses "Montana."
+Joan and Larry fall for one another and are married. When they return to her father's ranch, the couple are nervous that he will not approve of the pairing. However, to their surprise, John Prescott is delighted for the couple and believes Larry is the kind of person who can finally settle Joan. At their party, celebrating their nuptials, Joan sees Jeff, with whom Joan does a daring dance. As they finish dancing, Joan and Jeff share a lingering kiss. After Jeff and Larry come to blows, Joan is embarrassed that Larry resorted to violence.
+As Joan became familiar with Larry's posse of cowboy friends, she wants Larry to be accustomed to her group of highbrow city friends who are in Montana with John Prescott. She wants to go back to New York where the couple can live comfortably, but Larry feels it is his duty as a husband to provide for his wife and having her father take care of him is not an option.
+Later at another party, Larry catches Jeff trying to make another move on Joan, and the married couple get into a fight. In a fit of rage, she tells Larry that marrying him was the greatest mistake of her life and tells him to leave her alone. As he is walking away, she realizes her mistake and begs to be forgiven, but he rebuffs her. Even John Prescott advises him to forgive her, but Larry sees too many differences between the two to make the marriage work.
+With the marriage over and Larry refusing to speak to Joan, the Prescotts—Joan in tow—decide to take the train back to New York. En route, the train is held up by masked cowboys, who take Joan as their only hostage. However, the whole robbery is a ruse and one of the masked cowboys is Larry who has come to take Joan back to their new life.
+```
+Decision: ______
+Notes: ______
+
+### DOC 3 | doc_id 971 | Oklahoma Cyclone
+```text
+An outlaw on the run is hidden by the foreman of a ranch, the foreman being one of the biggest outlaws in the territory.
+```
+Decision: ______
+Notes: ______
+
+### DOC 4 | doc_id 1034 | Way Out West
+```text
+Windy, a sideshow barker, cheats a group of cowboys out of their pay, but is then robbed himself. When the cowboys discover they have been cheated, they initially decide to hang him, then decide to make him work off his debt. He falls in love with ranch owner Molly, and when he saves her life after she is bitten by a rattlesnake, he wins her heart.[2]
+```
+Decision: ______
+Notes: ______
+
+### DOC 5 | doc_id 1161 | The Painted Desert
+```text
+Two cowboy friends, Jeff (J. Farrell MacDonald) and Cash (William Farnum), are traveling through the desert in the southwest U.S., when they come upon a baby who has been abandoned in the back of a covered wagon. They can't leave the defenseless child, so decide to take the baby with them, however, they argue over which of them would be better suited to raising the child. When Cash ends up prevailing in the debate, this creates a lifelong rift between the two friends.
+Years later the baby has now grown into a young man, Bill Holbrook (William Boyd), who works with his adoptive father on their cattle ranch. Cash's erstwhile friend, Jeff, has remained in the area where the infant was found and has established his own ranch, centered on the water hole where the entire feud originally began, a feud which is still in full force. Jeff lives with his grown daughter, Mary Ellen (Helen Twelvetrees). The feud escalates when Cash wants to use the water hole on Jeff's property to water his cattle. Jeff is ready to confront Cash in a stand-off, preventing him from watering his cattle on the property Jeff has claimed, assisted by an itinerant cowboy, Rance Brett (Clark Gable), who has been smitten with Mary Ellen's beauty. The confrontation is temporarily avoided when Cash's herd unexpectedly stampedes.
+When Bill discovers tungsten on Jeff's property, he attempts to use it to close the division between his father and Jeff, however this only results in his father kicking him out. He turns to Jeff, and begins a mining operation, which actually has the opposite effect of Bill's original intention, only exacerbating the tension between Jeff and Cash. Bill and Jeff's partnership also causes tension with Rance, since Mary Ellen now shows an interest in Bill. After a shipment of tungsten which was on its way to pay the loan they had taken out to develop the mine is waylaid, Bill works furiously with the miners to replace it with another load. He is successful. However, as he is celebrating the success of the mine, as well as his impending nuptials with Mary Ellen, the mine is sabotaged by a series of explosions.
+Everyone believes the mine sabotage is the work of Cash, but it turns out to have been an act of jealousy on the part of Rance, who confesses, leaving the two old friends to reconcile, and their two children to marry.
+```
+Decision: ______
+Notes: ______
+
+### DOC 6 | doc_id 1681 | In Old Santa Fe
+```text
+A cowboy named Kentucky Ken (Ken Maynard) and his sidekick, Cactus (George "Gabby" Hayes), meet a beautiful woman named Lila Miller (Evalyn Knapp) when her car accidentally goes off the road. Lila's father, Charlie Miller (H. B. Warner), owns the dude ranch where Ken and Cactus intend to enter their prize horse Tarzan in a gruelling canyon race. Two other men, Chandler and Tracy, have also arrived for the race. They are also plotting to blackmail Charlie, who has a secret criminal past, for half of his gold mine and ranch operation earnings. Chandler also hopes that his blackmail scheme will force Charlie into granting him permission to marry Lila, who is showing a definite interest in Ken. Charlie refuses to be bullied, however, and claims he was innocent of the crime.
+Before the race, Chandler and Tracy trick the gambling-prone Cactus into a wager in which Tarzan will be the prize if Ken loses the race. To assure their victory, Tracy sets up a trip-wire on the course, which injures Tarzan and allows Tracy to win the race. After he discovers the broken wire and suspects foul play, Ken refuses to give up his horse to Chandler. Shamed by his foolish behavior, Cactus vows to identify the saboteur, whose boot prints he discovers in the ground near the wire.
+Meanwhile, Tracy double-crosses Chandler by robbing the ranch stagecoach carrying a shipment of Charlie's gold. During the robbery, the driver is killed. Ken, who is trying to catch the bandits, is jailed for the crime after Tracy implicates him to the sheriff. With the help of Cactus and Tarzan, Ken escapes from jail and arrives at the ranch just as Chandler shoots Tracy. Again, Ken is suspected of the killing. After Cactus arrives with proof that Tracy's boots match the prints found on the racecourse, Ken tricks Chandler into a confession by claiming he possesses a damning note left by Tracy.
+The sheriff reveals to Chandler that Charlie came to him about the blackmail attempt and that, unknown to Chandler, whose real name is Monte Korber, Charlie had been pardoned of the earlier crime years before. With his reputation at last clear, Ken is free to court Lila, who has always loved him.
+```
+Decision: ______
+Notes: ______
+
+### DOC 7 | doc_id 1963 | Texas Terror
+```text
+Sheriff John Higgins quits and goes into prospecting after he thinks he has killed his best friend in shooting it out with robbers. He encounters his dead buddy's daughter and helps her run Lazy End Ranch. Then she finds out about his past.
+```
+Decision: ______
+Notes: ______
+
+### DOC 8 | doc_id 2089 | Rhythm on the Range
+```text
+Doris Halliday (Frances Farmer), the daughter of a wealthy banker, is about to marry a man she doesn't love so the family will become richer. Her outspoken aunt Penelope Ryland (Lucile Gleason), the owner of the Frying Pan Ranch in Arizona, objects to their marriage, claiming people should only be married if they love each other. Doris starts to see Penelope's point and eventually runs away the night before the wedding.
+Doris hides in the wagon of a train owned by traveling cowboy Jeff Larabee (Bing Crosby). When they meet they take an immediate dislike for each other. Despite a few romantic moments, they fight all night long. The next day, Doris is to be left at a stop. When she is attacked by Jeff's prize bull, however, Jeff is forced to save her. The train eventually leaves without them. They decide to part their ways, until they discover it's a long way to the next stop. Doris secretly steals a car and gives Jeff a ride.
+Penelope and her employee Buck (Bob Burns), who happens to be a friend of Jeff, try to find Doris. They take a train hoping to locate her. On the train, Buck meets Emma Mazda (Martha Raye). Emma is attracted to him and tries to flirt, but Buck isn't really interested. They both take off at a stop and decide to travel together. Meanwhile, Doris' father initiates a search to find his daughter and promises the one who brings her back a $5,000 reward. A couple of criminals, who have seen Doris, try to catch her and bring her back.
+Jeff and Doris drive to his house, where they meet up with Buck and Emma, who are now in love and engaged. Buck suggests Jeff ask to marry Doris as well, but he is reluctant to. The moment they do fall in love, they are located by Robert and Penelope. Penelope blames Jeff for being a gold digger and tries to protect Doris from him. Offended and confused, Jeff runs away. Doris follows him and declares her love. Jeff gives in and they kiss.
+```
+Decision: ______
+Notes: ______
+
+### DOC 9 | doc_id 2327 | Cowboy from Brooklyn
+```text
+Singer Elly Jordan, a Brooklyn man who is terrified of animals, ends up broke along with his two musical partners at Hardy's Dude Ranch in Two Bits, Wyoming. The Hardys, Ma and Pop, daughter Jane and son Jeff, hire the men to play for the dudes. Sam Thorne, Jane's self-appointed boyfriend, ranch cowhand and amateur crooner, is jealous of Jane's interest in Elly. Elly is so successful as a cowboy singer, that when theatrical agent Ray Chadwick arrives at the ranch on a vacation and hears him, he signs Elly immediately. Chadwick thinks that Elly is a real cowboy and Jane coaches him to talk like one. In spite of his fear of animals, he gets away with the deception. He makes a successful screen test as a cowboy, using the name Wyoming Steve Gibson, but he and Chadwick, who now knows the truth, fear that the deception will be revealed when the movie people arrive in New York from Hollywood with Elly's contract.
+Meanwhile, Jane and some of the ranch people are traveling East as well so Sam can sing on Captain Rose's Amateur Hour in New York. Jane tells Sam that she is in love with Elly and Sam is so angry that when he isn't a big success on the show, he blurts out the truth about Elly's background. To prove that Elly is on the level, Chadwick and his assistant Pat Dunn suggest that he compete in a rodeo. They take Elly to Professor Landis, who hypnotizes him. Under hypnosis, Elly leaps on a horse, rides to Madison Square Garden, enters the bulldogging contest and sets a new record. He sneezes and wakes from the hypnosis, but the movie people are convinced that he is a real cowboy. He signs the contract and kisses Jane to seal the deal.
+
+
+
+```
+Decision: ______
+Notes: ______
+
+### DOC 10 | doc_id 2431 | Where the West Begins
+```text
+After being told by his ranch boss Lynn that she plans to sell her ranch to finance a move east, Jack is framed for cattle rustling by Barnes, the man set to buy the ranch. With the help of his pal Buzz, Jack escapes the noose and the two set out to clear Jack's name. In addition, Jack is suspicious of the reason why Barnes wants to own Lynn's ranch in the first place.
+```
+Decision: ______
+Notes: ______
+
+### DOC 11 | doc_id 2467 | Blue Montana Skies
+```text
+While driving a herd of cattle in northern Montana, cowboys Gene Autry (Gene Autry), Frog Millhouse (Smiley Burnette), and Steve (Tully Marshall) cross the border into Canada. Riding alone, Steve stumbles upon a convoy of fur smugglers who stab him and leave him to die in the woods. Before dying, he manages to scrawl the initials "HH".
+After discovering the body of their murdered friend and his final cryptic clue, Gene and Frog ride to the nearby HH ranch, which is owned by Dorothy Hamilton (June Storey) and her partner, Hendricks (Harry Woods). Unknown to Dorothy, Hendricks is the head of the fur smuggling ring. Suspicious of Hendricks, Gene and Frog stampede their cattle into the HH herd as an excuse to spend time at the ranch and investigate. Soon they discover that the furs are being smuggled into a storehouse on the ranch and then shipped out of the country. While preparing to escort another shipment of pelts, the smugglers discover Gene and Frog in the storeroom and, deciding to use Gene as a cover for their illegal activities, hijack him and his wagon.
+After the smugglers leave, Frog escapes from the storeroom and organizes a rescue party to search for Gene and his captors. As the smugglers hold up another warehouse of furs, Gene escapes and tries to prevent the robbery, but is shot in the arm. He manages to sound the alarm and then follows after the smugglers by dogsled. After catching up to the thieves, Gene sees them loading the furs into Hendricks' car. Gene causes a daring avalanche that traps the smugglers and exacts justice for the murder of his friend.
+```
+Decision: ______
+Notes: ______
+
+### DOC 12 | doc_id 2472 | The Bronze Buckaroo
+```text
+Cowboy Bob Blake receives a letter from his friend Joe Jackson, asking for help. Blake and his men travel to Jackson's ranch, only to discover from Jackson's sister Betty that Joe has been missing for three weeks. Meanwhile, Jackson's ranch hand (Slim Perkins) is learning to use ventriloquism to make the farm animals talk, and tries to convince the gullible Dusty to buy a talking mule.
+Blake discovers that Jackson is being held by a local land grabbing rancher, Buck Thorne, who (with his partner Pete) has discovered gold on Jackson's ranch. They killed Joe's and Betty's father, and are trying to force Joe to deed the land over to Thorne. Blake develops a plan to rescue Jackson from where he is being held above the saloon, but runs into trouble. Betty sends Blake's men into the saloon as backup and is kidnapped by Thorne, who then threatens to kill Betty and Joe if they do not sign the deed. While Dusty rides for the sheriff, Blake and his men backtrack Betty's horse (who arrived home riderless). A gun battle ensues, with the sheriff arriving in the nick of time. The villains are hauled off to jail, and Blake rides into the sunset with Betty.
+```
+Decision: ______
+Notes: ______
+
+### DOC 13 | doc_id 2489 | Colorado Sunset
+```text
+Tired of traveling around the country performing their music, singing cowboy Gene Autry (Gene Autry) and his Texas Troubadors decide to purchase a cattle ranch and settle down. When they arrive at the ranch purchased for them by Frog Millhouse (Smiley Burnette), they cannot believe that the herd consists of milkcows rather than the cattle they had anticipated.
+Soon they find themselves in the middle of a dairy war in which various farmers' trucks are being hijacked and destroyed in an attempt to drive them out of business. The town veterinarian, Dr. Rodney Blair (Robert Barrat), suggests that the Hall Trucking Company is behind the raids and proposes the establishment of a protective association. No one suspects that Blair and deputy sheriff Dave Haines (Buster Crabbe) are in fact the real masterminds behind the sabotage. When Gene vetoes Blair's idea of a protective association, the doctor directs his men to attack Gene's ranch, sending a secret code over the radio station owned by Haines's unsuspecting sister Carol (June Storey).
+During the raid, Gene captures Clanton (Jack Ingram), one of Blair's men, and turns him over to Sheriff George Glenn (William Farnum). Soon after, Blair arrives at the jail, kills the sheriff, and frees his henchman. Suspecting that Blair and Haines are involved in the raids, Gene accepts decides to run for sheriff against Haines, and he wins. Gene then convinces the ranchers to contract with the Hall Trucking Company. When he discovers Blair's secret radio messages, he tricks Dr. Blair and his men into an ambush in which the milk trucks are overturned, and the hijackers are caught. Gene and his men emerge victorious in the dairy war.
+```
+Decision: ______
+Notes: ______
+
+## Q10 – a spy goes on a secret mission (pool 18)
+### DOC 1 | doc_id 86 | Mabel's Blunder
+```text
+Mabel's Blunder tells the tale of a young woman who is secretly engaged to the boss's son.[1] The young man's sister comes to visit at their office, and a jealous Mabel, not knowing who the visiting woman is, dresses up as a (male) chauffeur to spy on them.
+```
+Decision: ______
+Notes: ______
+
+### DOC 2 | doc_id 310 | The Copperhead
+```text
+At the beginning of the American Civil War Milt Shanks, who owns a farm in Illinois, is asked by President Abraham Lincoln to join the Copperheads, a clandestine quasi-political organization whose sentiments lie with the South. His family and friends unknowing of his mission call him a traitor.
+His son later dies in a Civil War battle and his wife dies of heartbreak over the son's death. Shanks spends decades keeping silent about his involvement with the Copperheads until his granddaughter prepares to marry and he's forced to come clean about being involved in a secret Civil War Mission. With this understanding friends and family forgive him.
+```
+Decision: ______
+Notes: ______
+
+### DOC 3 | doc_id 361 | The Ace of Hearts
+```text
+The film is divided into ten chapters. A secret vigilante society's nine members pass judgment on others. They meet to decide the fate of a wealthy businessman they have been keeping under surveillance known as “The Man Who Has Lived Too Long” and vote to dispatch him with a homemade bomb concealed in a cigar case. Members Forrest (John Bowers) and Farallone (Lon Chaney) are both in love with the sole woman in the group, Lilith (Leatrice Joy). Forrest openly declares his love, but is spurned by Lilith, who is completely devoted to the "Cause".
+At a meeting later that day, as per their custom, Lilith deals playing cards, one at a time, to each of the society members; whoever receives the ace of hearts is to carry out the assassination. When Forrest is dealt the ace, Lilith offers to marry him that very day if it will give him courage. Forrest readily accepts, much to Farallone's distress. After the couple marries, the grief-stricken Farallone spends the night in the rain outside their apartment.
+The next morning, Lilith has been transformed by her love. She begs Forrest not to go through with the assassination. He replies that he is honor-bound to carry out his mission. He goes to the café where his target habitually dines and where Forrest works as a waiter.
+A distraught Lilith pleads with Farallone to stop Forrest. Farallone agrees to help the couple escape the society's punishment if Forrest fails his task, but extracts a promise of marriage from Lilith if Forrest is killed. Meanwhile, Forrest decides to abort his mission after he spies a young eloping couple seated next to the rich man’s table. When he returns to the secret council, the group's leader, Morgridge (Hardee Kirkland), sends the couple away to await Forrest's execution. Farallone begs the others to reconsider, but they are unmoved. When the cards are dealt, it is Farallone who gets the ace of hearts. Laughing, he carries out his part of the bargain with Lilith by setting off the bomb, killing all present.
+```
+Decision: ______
+Notes: ______
+
+### DOC 4 | doc_id 698 | The Legion of the Condemned
+```text
+In World War I, four young men from various walks of life sign up as flyers for the Lafayette Escadrille, a military unit known as "The Legion of the Condemned". The unit is composed mostly of American volunteer pilots flying fighter aircraft. All four men are running away from something: the law, love, or themselves. Whenever a dangerous mission comes up, the four men draw cards to see who will fly off to near-certain doom. With his best friend Byron Dashwood (Barry Norton) already having died in combat, Gale Price (Gary Cooper) draws the high card next time around.
+As he prepares to drop a spy behind enemy lines, Gale remembers the events leading up to this moment - recounting his ill-fated romance with Christine Charteris (Fay Wray), whom he now believes to be a German spy. As he approaches his aircraft, Gale discovers that his passenger is Christine, who is actually an operative in the French secret service. Before she can explain her true identity, Gale is obliged to fly Christine to her rendezvous point.
+Both young people are captured with Christine sentenced to be executed as a spy. Just before they go to the firing squad, a bombing raid takes place. Afterward, they are rescued by their unit and reconciled.[2]
+```
+Decision: ______
+Notes: ______
+
+### DOC 5 | doc_id 708 | The Mysterious Lady
+```text
+In Vienna, Captain Karl von Raden (Conrad Nagel) purchases a returned ticket to a sold-out opera and finds himself sharing a loge with a lovely woman (Greta Garbo). Though she repulses his first advance, she does spend an idyllic day with him in the countryside.
+Karl is called away to duty, however. Colonel Eric von Raden (Edward Connelly), his uncle and the chief of the secret police, gives him secret plans to deliver to Berlin. He also warns his nephew that the woman is Tania Fedorova, a Russian spy. Tania comes to him aboard the train, professing to love him, but he tells her he knows who she is. Dejected, she leaves.
+The next morning, when Karl wakes up, he finds the plans have been stolen. As a result, he is sentenced to military degradation and imprisonment for treason. However, Colonel von Raden visits him in prison and arranges for his release. He sends his nephew to Warsaw, posing as a Serbian pianist, to seek out the identity of the real traitor and thus exonerate himself.
+In Warsaw, by chance, Karl is asked to play at a private party where he once again crosses paths with Tania. She is being escorted by General Boris Alexandroff (Gustav von Seyffertitz), the infatuated head of the Russian Military Intelligence Department. Foolhardily, Karl plays a tune from the opera they attended together. She recognizes it, but does not betray him. As the party goers are leaving, she slips away for a few stolen moments with her love. The jealous Alexandroff suspects their feelings for each other. He hires Karl to play the next day at a ball he is giving at his mansion for Tania's birthday.
+While Alexandroff and Tania are alone in his home office, he receives a parcel containing the latest secrets stolen by the traitor, whom he casually identifies as Max Heinrich. Later, Tania steals the documents, gives them to Karl, and sends him out via a secret passage. However, it is all a trap. Alexandroff comes in and tells Tania that what she stole was mere blank paper; he shows her the real documents. He pulls out a gun and announces that he intends to use it on Karl, who has been captured outside. She struggles with Alexandroff and manages to fatally shoot him; the sound goes unheard amidst the merriment of the party. When the guards bring the prisoner, she pretends the general is still alive and wants to see him alone. She and Karl escape with the incriminating documents and get married.
+```
+Decision: ______
+Notes: ______
+
+### DOC 6 | doc_id 729 | Submarine
+```text
+Two sailor buddies have their friendship torn apart after the woman they both are in love with chooses one over the other. Their relationship gets re-evaluated when one of them becomes trapped in a submarine and the other gets sent on the rescue mission.
+```
+Decision: ______
+Notes: ______
+
+### DOC 7 | doc_id 1024 | Three Faces East
+```text
+The story takes place during World War I. The action opens on a French battlefield. After meeting with German spy Schiller Blacher (Erich von Stroheim), Z-1 (Constance Bennett) is sent on a mission to England. The action then moves into the London home of Sir Winston Chamberlain (William Holden- no relation to the 1950s star of the same name). Sir Winston does not know that his supposedly faithful butler, Vardar, is actually Blacher. When Z-1, as Frances Hawtree, arrives at the home, Vardar, who is in love with her, believes her to be a loyal German agent, but things turn out otherwise when she prevents him from sending a stolen code back to Germany and thus reveals her true allegiance.
+```
+Decision: ______
+Notes: ______
+
+### DOC 8 | doc_id 1060 | Body and Soul
+```text
+In World War I, American pilots Mal Andrews (Charles Farrell), Tap Johnson (Don Dillaway) and Jim Watson (Humphrey Bogart) enrol in a Royal Air Force squadron. Mal and Tap are worried that their friend Jim is cheating on his new bride. When General Trafford Jones (Ian MacLaren ) arrives to evaluate the squadron, he criticizes its lack of discipline and poor effort in aerial battles. Consequently, the general orders Watson to undertake a near-suicidal mission to shoot down an enemy balloon for his first flight with the squadron. Secretly, Mal joins him aboard the aircraft and when Jim is killed in the air battle, his friend manages to complete the mission and make it look like the dead pilot was a hero.
+At the base, Jim's wife Carla (Elissa Landi) is mistaken for "Pom Pom," his mistress. Mal falls in love with Carla and when Alice Lester (Myrna Loy), the real "Pom Pom", appears, she finds out that Tap is about to fly a mission. Lester is a German spy whose information sent to the enemy, results in Tap being killed. When Mal realizes that Carla is Jim's widow and not his mistress, he sets off on another mission, with the hope that he will return to his true love.
+```
+Decision: ______
+Notes: ______
+
+### DOC 9 | doc_id 1145 | Mata Hari
+```text
+In 1917, France is embroiled in World War I. Dubois, head of the French spy bureau, offers to spare the life of a captured agent (an uncredited Mischa Auer) if he will reveal who he is protecting. Dubois suspects it is Mata Hari, a celebrated exotic dancer, but the prisoner chooses execution by firing squad.
+Lieutenant Alexis Rosanoff of the Imperial Russian Air Force lands in Paris after a dangerous flight over enemy territory, bringing important dispatches from Russia. He persuades his superior, General Serge Shubin, to take him to see Mata Hari perform that night. Rosanoff is instantly smitten by her (as are most of the men of Paris). By youthful exuberance and good looks, he persuades her to spend the night with him. However, the next morning, she makes it clear to him that it was a one-time dalliance.
+Carlotta secretly instructs Mata Hari to report to Andriani, their spymaster. Andriani orders her to find out from General Shubin the contents of the dispatches Rosanoff brought.
+Meanwhile, when Dubois discloses his suspicions about Mata Hari to Shubin, the general laughs them off as ridiculous. However, Shubin has himself passed secret information to his lover Mata Hari, whom he is expecting for a private dinner. Rosanoff arrives unexpectedly, in case Shubin has further instructions before the pilot returns to Russia with more important dispatches. Upon learning of Rosanoff's mission, Mata Hari arranges for a confederate to steal the dispatches, photograph them and then return them undetected, while she keeps a puzzled, but delighted Rosanoff occupied.
+This is the opportunity for which Dubois has been waiting. He informs Shubin of Mata Hari's recent activities, inciting his jealousy. She comes to see the general, but is unable to persuade him she was only doing her job. In fact, she has fallen in love with the younger man. Furious, Shubin telephones Dubois and confirms that Mata Hari is a spy. She shoots him dead before he can carry through on his threat to implicate Rosanoff.
+Mata Hari goes into hiding, but when Andriani informs her that Rosanoff crashed and was seriously injured on his way back to Russia, she defies him and resigns to go to her love. Rosanoff has been blinded, but may recover his sight. After a joyful reunion (in which she does not reveal her desperate predicament), she is arrested by Dubois.
+At her trial, her lawyer, Major Caron, points out that Dubois' case is weak; all his testimony is second-hand. However, when Dubois threatens to have Rosanoff brought in to testify that he met her outside Shubin's office just after the murder, Mata Hari gives up. She is sentenced to death. She writes to Rosanoff, telling him that she cannot see him for a while, as she has to go to a sanatorium for her health.
+Shortly before her execution, Rosanoff is brought to her. The jailor and the attending nuns all maintain the pretense that they are in a sanatorium. Rosanoff tells the prisoner that he will likely see again and he looks forward to their future life together once she has recovered her health. Finally, Mata Hari is taken away to face the firing squad, with Rosanoff under the impression that she is going into surgery for a routine operation.
+```
+Decision: ______
+Notes: ______
+
+### DOC 10 | doc_id 1148 | Men of the Sky
+```text
+In the years before World War I, a love affair takes place between an American pilot named Jack Ames (Jack Whiting) and a French spy named Madeleine Aubert (Irene Delroy). Madeleine leaves her American fiancé to join her father (John St. Polis), another French spy, at an estate in Germany. Her father instructs her to accept the invitation of a Prussian officer, Eric von Coburg (Bramwell Fletcher), to live at his estate for a month.
+Jack, believing that Madeleine no longer loves him, joins the Lafayette Escadrille, a squadron of French and American flyers. His first duty is to take a French spy, dressed as a Prussian officer, over the lines. The spy is wounded during the crossing, however, and Jack must take his place.
+The French spy tells Jack that another French spy will signal him on the piano, playing a happy tune if danger threatens and sad music if the house is safe. Jack puts on the spy's uniform and arrives to find Madeleine at the piano. After Madeleine explains her mission, they continue to exchange messages.
+The Germans, however, become suspicious of Madeleine and on a night Jack is set to visit, she is entertaining officers of the German intelligence. One of them asks her to play sad music. Realizing that this will place Jack in danger, she signals Jack in Morse code with her left hand. The officers discover the trick, and Jack and Madeleine are captured, accompanying her father to the firing squad.
+```
+Decision: ______
+Notes: ______
+
+### DOC 11 | doc_id 1428 | After Tonight
+```text
+With the outbreak of World War I, a young woman (Constance Bennett) is unable to purchase a train ticket from Luxembourg to Austria. However, Rudolph "Rudy" Ritter (Gilbert Roland) is attracted to her and gets her aboard a train to Bern, Switzerland. Later, when the train is stopped short of their destination, she slips away while he goes in search of a car. He does not even know her name.
+Rudy turns out to be a captain in the Austrian Ministry of War assigned to deal with Russian spies, particularly the very successful K-14. He gets a lead when a secret message is intercepted; it contains information about a newly improved flamethrower. Rudy is assigned to Major Lieber (Edward Ellis), the man in charge of the unit developing the weapon.
+Rudy is delighted when Lieber introduces him to nurse Karen Schöntag, his former traveling companion. Rudy sees Karen every night, and the pair fall in love. However, Karen is actually K-14. She narrowly escapes being caught by Rudy and his men, then is brought in for questioning when she goes to a certain staircase that Rudy knows is being used by the Russians to transfer messages. Rudy refuses to believe she is a spy and does not even search her. Major Lieber, however, notices something odd about one of the books she had with her; one page has been freshly torn out (the one with an invisible message).
+Faced with the mounting evidence, Rudy sets a trap. He has Russian-speaking Private Muller sent to K-14's hospital masquerading as a prisoner of war. Muller gives K-14 the Russian recognition signal (two circles) and passes her a message, ordering her to meet an agent at a deserted house at nine o'clock that night. K-14 is suspicious, but feels she must go. Her contact insists on taking her there. After she incriminates herself to "Russian" agent Lehan (Mischa Auer), Rudy is forced to arrest her. Fortunately, K-14's associate shoots Rudy and knocks out Lehan. He has to drag K-14 away from the wounded Rudy, who also urges her to flee.
+After the war ends, the two meet by chance at a Swiss train station. This time, Rudy does not let her get away.
+```
+Decision: ______
+Notes: ______
+
+### DOC 12 | doc_id 1568 | Shanghai Madness
+```text
+After attacking and destroying a Chinese outpost, an American officer is dismissed from the US Navy and instead finds himself in charge of a gunboat and tries to prevent a mission being overrun by Communist insurgents.
+```
+Decision: ______
+Notes: ______
+
+### DOC 13 | doc_id 1686 | Journal of a Crime
+```text
+Francoise is a jealous wife who spies on her playwright husband, Paul, one evening after a play and overhears him and his lover Odette, the star of the show, quarreling in the street about him leaving his wife. He protests because he does not want to hurt his wife. Paul comes home at 3am and finds that Francoise has waited up for him. Unbeknownst to him, she is distressed at the news and pretends that she knows nothing of the affair. She attempts to seduce him but fails. The more he tries to tell her that he's leaving her, she becomes increasingly agitated, speaking more rapidly as she backs out the door and leaves him alone in the bedroom.
+The next morning, Francoise sees a lawyer to find out how she can keep Paul from divorcing her and learns that there is nothing legally she can do to compel him to stay. That night at the theater, Paul tries to tell Odette why he was not able to tell Francoise he is leaving her. She is upset as he has promised and failed at this before. He promises to leave Francoise that night and Odette tells him that she will not kiss him again until he has left. Later during the rehearsel, a shot rings and Odette falls to the floor dead. The police are summoned and arrest Castelli, a man who had robbed a bank and killed a teller earlier that day and hid in the theater. However, he swears that he does not know Odette and he did not kill her.
+As Paul leaves the theater, he finds his own gun tossed into a fire bucket full of water and immediately knows that his wife committed the murder. Later that evening, he confronts her and calls her a fiend. She tells him that she intends not to say anything and at first he threatens to turn her in to the police. Instead he tells her that he will stay and keep her secret to watch her fall apart.
+Over the months, Françoise becomes weighted down by her guilt. When she learns that Castelli has been sentenced to death for the murder of Odette, she goes to the district attorney and asks for permission to see the condemned man. Her request is granted and she confesses to him that she murdered Odette. He tells her that she should go away and to never mention it again, he would have been executed for killing the bank teller anyway.
+Six month later Paul tells Francoise that she is the only person suffering more than him but as long as she won't confess, she will continue to die inside. Later, Paul tells her that she is the only person who can help herself. She then decides to turn herself in for the murder. Paul says that he will stand by her throughout her upcoming ordeal. On her way to the attorney general's office, she saves a boy from being killed by a truck, but she gets hit instead and sustains a critical head injury. The doctor tells Paul that while Francoise will live, she has lost her memory of her entire life and how to do basic functions such as feeding herself, their names and her entire life history. This includes her murder and subsequent guilt. Paul takes Francoise to the south of France and helps her recuperate, as he is convinced that this is God's plan.
+```
+Decision: ______
+Notes: ______
+
+### DOC 14 | doc_id 1942 | Rendezvous
+```text
+In April 1917, former newspaperman William Gordon (William Powell) is commissioned in the U.S. Army. The day before he is to leave Washington, D.C. for France, he meets socialite Joel Carter (Rosalind Russell) at an embassy gathering. The couple spend the day together where Gordon confides that because he once wrote a book on cryptography under a pen name, the army is searching for him to put him to work behind a desk, but he is eager to get into the fighting. Just before he boards his train, Gordon is ordered to report to Assistant Secretary of War John Carter (Samuel S. Hinds). Over his objections, Carter assigns Gordon to the code-breaking room to help break an intercepted German message that Major Brennan (Lionel Atwill), an experienced British cryptologist, has been unable to decipher. Gordon learns that Carter is Joel's uncle, and that she revealed his true identity to keep him in Washington.
+The U.S. is deeply concerned about the U-boat threat to its troop and supply convoys headed to France. To defeat the threat, British escorts will meet American transports before they enter the most dangerous zone. The rendezvous point will not be given to the ships until the day before they meet, transmitted by wireless in a new code devised by Major Brennan. An ammunition ship is sent first to test the new system. However a German spy ring in the city has already gained access to the code and allows the ship through to lure more valuable troop transports into their U-boat trap. Gordon deciphers the intercepted message and realizing that the code has been compromised, alerts his superiors. A troop convoy has already sailed for France and in three days they will have to send it the rendezvous location in the no longer secret code.
+Brennan suspects his mistress, Olivia Karloff (Binnie Barnes), has stolen his code. He catches her red-handed, but she shoots and kills him in panic. Her unhappy superiors order her to divert the Americans away from the spy ring. Although he has a circular mailed to Olivia that contains a message written in invisible ink, and has her brought in for questioning, Gordon releases her to lead him to the rest of the spies. Joel mistakenly thinks he has been enchanted by her seductive wiles. Olivia covertly warns Captain Nicholas Nieterstein (Cesar Romero), an attaché in a foreign embassy who is part of the spy ring, that the Americans have the circular, which requires use of a reagent to reveal the message. Olivia is told that the spy ring is going to betray Nieterstein to dupe the Americans into transmitting the rendezvous location to the troop convoy.
+Dining later with Gordon, Olivia "accidentally" drops one of Nieterstein's military medals in her possession into a glass of water, revealing the reagent and his complicity. The stolen code book is found in his possession, planted by his own compatriots, and he is arrested. Nieterstein commits suicide. Gordon forces Olivia to lead him to the spies in a hotel staffed by enemy agents. Joel jealousy follows them and becomes a hostage of the spies. Gordon is also captured and under duress pretends to decode the position message to the convoy. However he has given them coordinates of the hotel. When the spy ring passes along the information, the Americans intercept it, and Carter recognizes the address. Justice Department agents shoot their way into the hotel to rescue Gordon and Joel. Gordon resumes his journey to France, but as he is about to board his train, Joel again uses her influence to keep him in Washington.
+```
+Decision: ______
+Notes: ______
+
+### DOC 15 | doc_id 2011 | Crack-Up
+```text
+At the christening of the "Wild Goose," an experimental aircraft designed for transatlantic flights, a number of significant industry figures from the Fleming-Grant Airways Corporation are present. President John R. Fleming (Ralph Morgan) introduces the test pilots, Ace Martin (Brian Donlevy) and Joe Randall (Thomas Beck), along with Joe's fiancée, Ruth Franklin (Helen Wood). The eccentric Colonel Gimpy (Peter Lorre) convinces company people that he loves aviation and joins the group. He is really Baron Rudolph Maximilian Tagger, the head of a foreign spy ring, who plans to steal plans for the company's new secret "D.O.X." bomber design.
+Gimpy seeks out a disgruntled Ace Martin and offers him money to betray his employer. Ace uses Joe, his young protégé, to obtain the plans, telling him he had made the blueprints. The Baron's Operative #77 (J. Carrol Naish), secretly working for another spy organization, attempts to get the plans, offering Ace three times more money. The meeting between the two is watched by the baron, forcing Ace to kill the spy and keep the plans to bargain directly with the baron.
+On the maiden flight of the "Wild Goose", Ace and Joe are flying to Berlin with the company president on board. When they are in the air, Colonel Gimpy reveals that he has stowed away to accompany them. A gas cap comes loose, jeopardizing the flight. Ace volunteers to climb out onto the wing and secure the gas cap.
+At the War Department, officials tell Ruth that Joe has been unwittingly drawn into a spy operation. She radios the aircraft, now far off course over the Atlantic Ocean, convincing Joe to turn Ace in. Reacting angrily, he tries to shake Ace off the wing, but is restrained by the others. When Ace returns, a struggle over the controls leads to a burst of steam spraying over Ace's face, blinding him and the aircraft being forced to ditch in the ocean.
+With death imminent, as water fills the cabin, Ace shoots the baron and gives Joe the only life jacket, along with the bomber blueprints, so that he will be rescued by a nearby steamer. The three doomed men left on board smoke a last cigarette as the "Wild Goose" sinks.
+```
+Decision: ______
+Notes: ______
+
+### DOC 16 | doc_id 2058 | Love on the Run
+```text
+Rival London-based American newspaper correspondents Michael "Mike" Anthony (Clark Gable) and Barnabas "Barney" Pells (Franchot Tone) flip a coin to determine who will cover which of two boring assignments. Mike gets to cover the wedding of millionairess Sally Parker (Joan Crawford) to fortune-seeking Prince Igor (Ivan Lebedeff), while Barney has to interview aviator Baron Otto Spandermann (Reginald Owen) and his wife, Baroness Hilda (Mona Barrie).
+When Mike sees Sally running out of the church, he follows her, hoping to get a story. At her hotel, Mike runs into the suspicious Barney, but does not tell him what just happened. He then sneaks into Sally's hotel room, tells her that he has admired her for years, and suggests that he help her "get away from it all." When the gigolo prince comes to the hotel, Mike slugs him when the prince recognizes him as a reporter. He and Sally run away, using the Baron and Baroness's flying suits as disguises. Barney chases them to the airport, but is too late. They fly away, though neither is a pilot. Just before they crash land in France, they find a munitions map in a bouquet of flowers intended for the Baroness and realize that the aviators are spies.
+Although Mike has sent a secret cablegram about Sally to his editor, Lees Berger (William Demarest), in New York, he is even more excited about the spy story. In Paris, Mike and Sally are found by Barney, then are spotted by the Baron and Baroness. Barney comes along when they flee, but Mike pushes him into the back of the truck they steal and convinces Sally that Barney is a lowlife reporter. By nightfall, they arrive at the Palace of Fontainebleau and sneak in to spend the night. During the evening, they realize that they are in love, and Mike tries to tell her that he is a reporter, but cannot. Next morning, Barney finds them again, but Sally does not believe him when he accuses Mike of being a reporter too. Soon, however, an ashamed Mike gives her a newspaper with his byline. He apologizes and tells her he loves her, but she sends him away. When Barney arrives, she says she will give him the greatest story of his career, and they go off to make headlines.
+A short time later, while they are traveling by train to Nice, Sally realizes that she still loves Mike and wants to go to him, but just then the Baron and Baroness come into their compartment with guns and demand that Sally give them the map. When they do not find it, after pushing Barney off the train, they leave. Barney catches up with Mike at a cafe in Paris and tells him what happened, Mike decides to save Sally. In Nice, Mike is reunited with Sally, and they go to the train station. In the station, the Baroness switches clothes with Sally in the ladies room, then goes with Mike, posing as Sally. The Baron finds Sally and takes her to a restaurant. She tries to alert the police, but when two policemen arrive, they believe the Baron's story that she stole his aircraft.
+The Baron then kidnaps Sally and the policemen and takes them to his chateau, where the Baroness has Mike bound and gagged. Having followed Mike and the Baroness (thinking that she was Sally), Barney at first laughs at Mike, then frees him. Using various ruses, Mike, Sally and the policemen eventually overwhelm the spies. Sally and Mike go off, leaving Barney tied up, but Mike has a change of heart and returns, once again finding Barney trying to get his story first by using the chateau phone to cable his editor. They finally agree to file a joint byline. Sally and Mike agree that they will soon be married.
+```
+Decision: ______
+Notes: ______
+
+### DOC 17 | doc_id 2352 | Her Jungle Love
+```text
+Two pilots (Ray Milland, Lynne Overman) on a rescue mission meet a white jungle girl (Dorothy Lamour) in the South Seas.
+```
+Decision: ______
+Notes: ______
+
+### DOC 18 | doc_id 2419 | The Terror of Tiny Town
+```text
+The film begins with a man on a stage who is the only cast member in the entire film who is of average height. The M.C. goes on to say that this film is the first of its kind and names it The Terror of Tiny Town. Then walks on stage the hero, Buck Larson who interrupts the emcee, telling him that the story is serious as he is the hero and will become the biggest star in Hollywood. The villain of the film, Bat Haines, comes on stage to say that he will be the biggest star in Hollywood. The two then proceed to argue and try to fight each other. The emcee breaks them up and lets the film proceed.
+The townspeople are at work while singing Laugh Your Troubles Away. Buck Larson’s father, Pop Larson, tells Buck that he wants him to go to the ranch and find out why the calves are disappearing. Bat Haines and his gang are seen roping the calves while riding Shetland ponies. Buck spots the cattle rustlers, and they run off before he can see them up close. The rustlers plant a branding iron with the initials of a neighboring rancher, Tex Preston. Meanwhile, Bat tells Tex that the Larsons are shooting his cattle.
+Later Tex goes to town to retrieve his niece, Nancy Preston, who was orphaned and will now live with her uncle. In the town saloon Bat tells the sheriff to stay out of the Larson and Preston feud or he will be sent back to the jail. He also reveals that he will rob a stagecoach carrying money. While Bat and his gang try to rob the carriage, Buck and his group see the attack and run Bat Haines off. Buck is able to stop the runaway carriage that is carrying Preston’s niece, Nancy. After Nancy gives Buck her thanks, Buck takes Nancy back into town. Buck and Nancy’s romance continues, but they have to meet in secret due to the family feud. Nancy and Buck are discovered by Pop Larson and are forced to stay away from each other.
+Buck chases after Nancy and together they ride away. Bat spies on the couple and tells Tex that they are together. Tex rides to meet them and sends Nancy home. Buck convinces Tex that someone else has stolen their property. As Tex rides away he is murdered by Bat who then tries to kill Buck, but fails. Bat tells Nancy that it was Buck who shot Tex. Bat forces the sheriff to arrest Buck for Tex’s murder. Buck confronts Nancy and convinces her he didn’t shoot Tex, and in the process figures out that it is Bat who is causing all the problems.
+Buck confronts Bat in the town’s saloon and punches him. The Sheriff then takes Buck into custody. Bat plans to take matters into his own hands and tries to have Buck hanged without a trial. Buck sends Nancy to the Larson ranch to round up people who will help Buck escape. As the angry mob closes in on Buck, the sheriff intervenes but is shot by Bat. Bat escapes through the window before the Larson crew arrives. Buck chases after Bat to his secret hideout. Meanwhile, the angry dance hall girl, Nita, plants dynamite in Bat’s cabin. She is angry after Bat neglected and hit her. Buck and Bat engage in a final duel inside the cabin. Buck is able to run out of the cabin at the last second, leaving Bat Haines behind. The cabin blows up as Bat prepares to shoot Buck in the back of the head. Buck and Nancy are finally able to share a kiss.
+```
+Decision: ______
+Notes: ______

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#060812">
+  <meta name="description" content="Movie Plot Finder: search 2,500 movie plots by story, keywords, or similarity.">
+  <title>Movie Plot Finder</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23a78bfa'/%3E%3Cstop offset='1' stop-color='%2338bdf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='%2310142b'/%3E%3Cpath d='M12 9.5v13l11-6.5-11-6.5Z' fill='url(%23g)'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__bg" aria-hidden="true">
+      <span class="hero__beam"></span>
+      <span class="hero__grain"></span>
+    </div>
+
+    <div class="wrap hero__inner">
+      <div class="topbar">
+        <a class="brand" href="#workspace" aria-label="Movie Plot Finder search">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M8.5 5.6v12.8L19 12 8.5 5.6Z" fill="currentColor"/></svg>
+          </span>
+          <span class="brand__name">Movie Plot Finder</span>
+        </a>
+        <div class="engine-status" id="engine-status" data-state="loading" role="status" aria-live="polite">
+          <span class="engine-status__dot" aria-hidden="true"></span>
+          <span id="engine-status-text">Connecting</span>
+        </div>
+      </div>
+
+      <div class="hero__content">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Plot-powered movie discovery</p>
+          <h1 class="hero__title">
+            <span class="hero__title-line">Movie Plot</span>
+            <span class="hero__title-line hero__title-line--grad">Finder</span>
+          </h1>
+          <p class="hero__lead">Describe a story. Find the film that tells it.</p>
+
+          <div class="hero__stats" id="stats" aria-live="polite" aria-label="Index statistics">
+            <div class="stat">
+              <span class="stat__value" id="stat-documents">—</span>
+              <span class="stat__label">Movies indexed</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value" id="stat-terms">—</span>
+              <span class="stat__label">Index terms</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value" id="stat-titles">—</span>
+              <span class="stat__label">Unique titles</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <span class="hero__halo"></span>
+          <span class="orbit orbit--outer"><i></i></span>
+          <span class="orbit orbit--inner"><i></i></span>
+          <span class="hero__reel">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M9 6.2v11.6L18.5 12 9 6.2Z" fill="currentColor"/></svg>
+          </span>
+          <span class="float-tag float-tag--one"><i></i>Plot search · Top 10</span>
+          <span class="float-tag float-tag--two">TF-IDF similarity</span>
+          <span class="float-tag float-tag--three">Boolean AND / OR</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap workspace" id="workspace">
+    <div class="data-alert" id="data-alert" role="alert" hidden></div>
+
+    <div class="search-shell">
+      <nav class="tabs" role="tablist" aria-label="Search modes">
+        <button class="tab active" id="tab-search" role="tab" aria-selected="true" aria-controls="panel-search" data-tab="search" type="button">
+          <span class="tab__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+          </span>
+          <span class="tab__text">
+            <span class="tab__label">Plot Search</span>
+            <span class="tab__sub">Describe a story</span>
+          </span>
+        </button>
+        <button class="tab" id="tab-boolean" role="tab" aria-selected="false" aria-controls="panel-boolean" data-tab="boolean" type="button" tabindex="-1">
+          <span class="tab__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h8M17 7h3M4 17h3M12 17h8"/><circle cx="14.5" cy="7" r="2.5"/><circle cx="9.5" cy="17" r="2.5"/></svg>
+          </span>
+          <span class="tab__text">
+            <span class="tab__label">Boolean Search</span>
+            <span class="tab__sub">Combine keywords</span>
+          </span>
+        </button>
+        <button class="tab" id="tab-similar" role="tab" aria-selected="false" aria-controls="panel-similar" data-tab="similar" type="button" tabindex="-1">
+          <span class="tab__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></svg>
+          </span>
+          <span class="tab__text">
+            <span class="tab__label">More Like This</span>
+            <span class="tab__sub">Start from a film</span>
+          </span>
+        </button>
+        <button class="tab" id="tab-spell" role="tab" aria-selected="false" aria-controls="panel-spell" data-tab="spell" type="button" tabindex="-1">
+          <span class="tab__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="m5 12.5 3.2 3.2L14.5 8"/><path d="M14 19h6"/><path d="M5 5h9"/></svg>
+          </span>
+          <span class="tab__text">
+            <span class="tab__label">Spelling Correction</span>
+            <span class="tab__sub">Fix titles and words</span>
+          </span>
+        </button>
+      </nav>
+
+      <!-- Plot Search -->
+      <section class="panel active" id="panel-search" role="tabpanel" aria-labelledby="tab-search" data-panel="search">
+        <div class="panel__head">
+          <div>
+            <span class="panel__kicker">Mode 01</span>
+            <h2>Plot Search</h2>
+            <p class="panel__desc">Describe the story you have in mind. The engine returns the ten closest plots by TF-IDF cosine similarity.</p>
+          </div>
+          <span class="panel__badge">Top 10 ranked</span>
+        </div>
+
+        <form class="search-form" id="search-form" novalidate>
+          <div class="field field--grow">
+            <svg class="field__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+            <input id="search-input" type="text" placeholder="Example: detective and love story" aria-label="Plot search query" autocomplete="off" spellcheck="false">
+          </div>
+          <button class="btn btn--primary" type="submit" data-loading-label="Searching plots">
+            <span class="btn__spinner" aria-hidden="true"></span>
+            <span class="btn__label">Search plots</span>
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </form>
+
+        <div class="examples">
+          <span class="examples__label">Try a search</span>
+          <button class="chip" data-query="detect love" type="button">detect love</button>
+          <button class="chip" data-query="space adventure" type="button">space adventure</button>
+          <button class="chip" data-query="haunted house" type="button">haunted house</button>
+        </div>
+
+        <div id="search-message" class="message" role="status" aria-live="polite"></div>
+        <div id="search-suggestions" class="suggestions" role="status" aria-live="polite"></div>
+        <ol id="search-results" class="results results--ranked" aria-label="Plot search results" aria-live="polite"></ol>
+      </section>
+
+      <!-- Boolean Search -->
+      <section class="panel" id="panel-boolean" role="tabpanel" aria-labelledby="tab-boolean" data-panel="boolean">
+        <div class="panel__head">
+          <div>
+            <span class="panel__kicker">Mode 02</span>
+            <h2>Boolean Search</h2>
+            <p class="panel__desc">Use one term, <code>term1 AND term2</code>, or <code>term1 OR term2</code>. Parentheses and longer expressions are not supported.</p>
+          </div>
+          <span class="panel__badge">Strict syntax</span>
+        </div>
+
+        <form class="search-form" id="boolean-form" novalidate>
+          <div class="field field--grow">
+            <svg class="field__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h8M17 7h3M4 17h3M12 17h8"/><circle cx="14.5" cy="7" r="2.5"/><circle cx="9.5" cy="17" r="2.5"/></svg>
+            <input id="boolean-input" type="text" placeholder="Example: detect AND love" aria-label="Boolean search query" autocomplete="off" spellcheck="false">
+          </div>
+          <button class="btn btn--primary" type="submit" data-loading-label="Running query">
+            <span class="btn__spinner" aria-hidden="true"></span>
+            <span class="btn__label">Run query</span>
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </form>
+
+        <div class="examples">
+          <span class="examples__label">Try a query</span>
+          <button class="chip" data-query="detect AND love" type="button">detect AND love</button>
+          <button class="chip" data-query="detect OR space" type="button">detect OR space</button>
+          <button class="chip" data-query="detect" type="button">detect</button>
+        </div>
+
+        <div id="boolean-message" class="message" role="status" aria-live="polite"></div>
+        <div id="boolean-count" class="count" role="status" aria-live="polite"></div>
+        <ol id="boolean-results" class="results results--compact" aria-label="Boolean search results" aria-live="polite"></ol>
+      </section>
+
+      <!-- More Like This -->
+      <section class="panel" id="panel-similar" role="tabpanel" aria-labelledby="tab-similar" data-panel="similar">
+        <div class="panel__head">
+          <div>
+            <span class="panel__kicker">Mode 03</span>
+            <h2>More Like This</h2>
+            <p class="panel__desc">Pick a movie. The engine compares its plot with every other movie and returns the five closest matches.</p>
+          </div>
+          <span class="panel__badge">Top 5 similar</span>
+        </div>
+
+        <form class="search-form" id="similar-form" novalidate>
+          <div class="field field--grow field--select">
+            <svg class="field__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M8 5v14M16 5v14M3 9.5h5M3 14.5h5M16 9.5h5M16 14.5h5"/></svg>
+            <select id="similar-select" aria-label="Choose a movie"></select>
+            <svg class="field__chevron" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </div>
+          <button class="btn btn--primary" type="submit" data-loading-label="Finding matches">
+            <span class="btn__spinner" aria-hidden="true"></span>
+            <span class="btn__label">Find similar</span>
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </form>
+
+        <div id="similar-source" class="source" aria-live="polite"></div>
+        <div id="similar-message" class="message" role="status" aria-live="polite"></div>
+        <ol id="similar-results" class="results results--similar" aria-label="Similar movies" aria-live="polite"></ol>
+      </section>
+
+      <!-- Spelling Correction -->
+      <section class="panel" id="panel-spell" role="tabpanel" aria-labelledby="tab-spell" data-panel="spell">
+        <div class="panel__head">
+          <div>
+            <span class="panel__kicker">Mode 04</span>
+            <h2>Spelling Correction</h2>
+            <p class="panel__desc">Fix a misspelled movie title or spot unknown words in a plot query. Both tools use edit distance with a maximum of two.</p>
+          </div>
+          <span class="panel__badge">Edit distance ≤ 2</span>
+        </div>
+
+        <div class="spell-grid">
+          <article class="spell-card">
+            <div class="spell-card__head">
+              <span class="spell-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></svg>
+              </span>
+              <div>
+                <h3>Movie Title Correction</h3>
+                <p>Finds the closest title with Levenshtein distance up to 2.</p>
+              </div>
+            </div>
+
+            <form class="search-form search-form--stack" id="title-form" novalidate>
+              <div class="field field--grow">
+                <svg class="field__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></svg>
+                <input id="title-input" type="text" placeholder="Example: Love Undr Fire" aria-label="Movie title to correct" autocomplete="off" spellcheck="false">
+              </div>
+              <button class="btn btn--primary" type="submit" data-loading-label="Checking title">
+                <span class="btn__spinner" aria-hidden="true"></span>
+                <span class="btn__label">Correct title</span>
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </form>
+
+            <div class="examples">
+              <span class="examples__label">Try a title</span>
+              <button class="chip" data-query="Love Undr Fire" data-target="#title-input" type="button">Love Undr Fire</button>
+              <button class="chip" data-query="Bluebeard's Eighth Wif" data-target="#title-input" type="button">Bluebeard's Eighth Wif</button>
+            </div>
+
+            <div id="title-result" class="spell-result" role="status" aria-live="polite"></div>
+          </article>
+
+          <article class="spell-card">
+            <div class="spell-card__head">
+              <span class="spell-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>
+              </span>
+              <div>
+                <h3>Query Word Suggestions</h3>
+                <p>Finds known index words close to unknown words in your query.</p>
+              </div>
+            </div>
+
+            <form class="search-form search-form--stack" id="vocab-form" novalidate>
+              <div class="field field--grow">
+                <svg class="field__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 3.2 3.2L14.5 8"/><path d="M14 19h6"/><path d="M5 5h9"/></svg>
+                <input id="vocab-input" type="text" placeholder="Example: detectt lovve" aria-label="Query words to check" autocomplete="off" spellcheck="false">
+              </div>
+              <button class="btn btn--primary" type="submit" data-loading-label="Finding suggestions">
+                <span class="btn__spinner" aria-hidden="true"></span>
+                <span class="btn__label">Suggest words</span>
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </form>
+
+            <div class="examples">
+              <span class="examples__label">Try a query</span>
+              <button class="chip" data-query="detectt lovve" data-target="#vocab-input" type="button">detectt lovve</button>
+              <button class="chip" data-query="haunted howse" data-target="#vocab-input" type="button">haunted howse</button>
+            </div>
+
+            <div id="vocab-result" class="spell-result" role="status" aria-live="polite"></div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

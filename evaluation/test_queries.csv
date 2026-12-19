@@ -1,0 +1,11 @@
+qid,query,boolean_query
+Q1,a detective investigates a murder,detective AND murder
+Q2,a bank robbery is planned or attempted,bank AND robbery
+Q3,a prisoner escapes from prison,prison AND escape
+Q4,soldiers fight in a war,soldier AND war
+Q5,a house appears to be haunted,ghost AND house
+Q6,a kidnapping leads to a rescue,kidnap AND rescue
+Q7,a lawyer takes part in a murder trial,lawyer AND court
+Q8,a king or queen faces a political crisis,king OR queen
+Q9,cowboys work on a ranch,cowboy AND ranch
+Q10,a spy goes on a secret mission,spy AND secret
